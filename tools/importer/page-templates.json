@@ -1,0 +1,125 @@
+{
+  "templates": [
+    {
+      "name": "privacy-center",
+      "urls": [
+        "https://www.abbvie.com/privacy-center.html"
+      ],
+      "representativeUrl": "https://www.abbvie.com/privacy-center.html",
+      "description": "AbbVie Privacy Center landing page: inset-panel hero, intro with helpful links sidebar, teaser, audience cards, media/text rows on light-blue band, and closing text",
+      "blocks": [
+        {
+          "name": "hero-inset-panel",
+          "instances": [
+            ".hero-container"
+          ]
+        },
+        {
+          "name": "columns-sidebar-links",
+          "instances": [
+            ".section.grid-container.content-regular:not(.bg-f1f3ff):has(.grid-cols-8)"
+          ]
+        },
+        {
+          "name": "columns-teaser",
+          "instances": [
+            ".teaser .teaser-content"
+          ]
+        },
+        {
+          "name": "cards-borderless",
+          "instances": [
+            ".section.grid-container.content-regular:not(.bg-f1f3ff):has(.grid-cols-4)"
+          ]
+        },
+        {
+          "name": "columns-media-text",
+          "instances": [
+            ".section.grid-container.bg-f1f3ff"
+          ]
+        }
+      ],
+      "urlPattern": "/*",
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero",
+          "selector": [
+            ".section.hero-container-container"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-inset-panel"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Intro and helpful links",
+          "selector": [
+            ".section.grid-container.content-regular:not(.bg-f1f3ff):has(.grid-cols-8)"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-sidebar-links"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "We are transparent teaser",
+          "selector": [
+            ".section.teaser-container"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-teaser"
+          ],
+          "defaultContent": [
+            ".teaser .teaser-eyebrow"
+          ]
+        },
+        {
+          "id": "section-4",
+          "name": "Audience cards",
+          "selector": [
+            ".section.grid-container.content-regular:not(.bg-f1f3ff):has(.grid-cols-4)"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-borderless"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-5",
+          "name": "Choices and commitment",
+          "selector": [
+            ".section.grid-container.bg-f1f3ff"
+          ],
+          "style": "light-blue",
+          "blocks": [
+            "columns-media-text"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-6",
+          "name": "We prioritize your security",
+          "selector": [
+            ".section.container-medium.custom-title-container"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": [
+            ".section.container-medium .custom-title-wrapper",
+            ".section.container-medium .text-container-wrapper"
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "projectType": "xwalk"
+  }
+}

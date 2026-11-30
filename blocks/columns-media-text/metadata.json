@@ -1,0 +1,28 @@
+{
+  "variantName": "columns-media-text",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "stacked rows of large image left and heading/text right",
+    "summary": "Alternating rows of large image left and heading/text right"
+  },
+  "contentPattern": {
+    "structure": "one row per pairing, two cells: [image | heading + paragraphs/list]",
+    "source": "library /block-collection/columns + blocks/columns/_columns.json",
+    "rows": [
+      {
+        "row": "1..n",
+        "cells": [
+          "column 1 content (text/image/links)",
+          "column 2 content"
+        ],
+        "notes": "Each row has the same number of cells. section-2: 1 row [intro paragraph | eyebrow \"HELPFUL LINKS\" + Contact Us link]; section-3: 1 row [H2 heading | paragraph + CTA]; section-5: 2 rows [image | H3 + paragraphs/list]."
+      }
+    ]
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Feature rows pairing a photo with explanatory copy.",
+  "reuseGuidance": "Image cell detected automatically, so image may be on either side.",
+  "sourceUrl": "https://www.abbvie.com/privacy-center.html"
+}

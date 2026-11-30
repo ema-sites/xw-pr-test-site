@@ -1,0 +1,60 @@
+/* source: .teaser on abbvie.com/privacy-center — large heading left (≈653px),
+   24px lead text + text CTA right (≈540px) */
+.columns-teaser > div {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.columns-teaser .columns-teaser-heading h1,
+.columns-teaser .columns-teaser-heading h2,
+.columns-teaser .columns-teaser-heading h3 {
+  margin: 0;
+  font-family: var(--brand-heading-font);
+  font-size: var(--brand-heading-xl);
+  font-weight: 800;
+  line-height: 1.1112;
+  letter-spacing: -0.02em;
+}
+
+.columns-teaser .columns-teaser-heading em,
+.columns-teaser .columns-teaser-heading .accent {
+  color: var(--accent-color);
+  font-style: normal;
+}
+
+.columns-teaser .columns-teaser-body p {
+  margin: 0;
+  font-size: var(--brand-lead-m);
+  line-height: 1.3334;
+}
+
+.columns-teaser .columns-teaser-body p.columns-teaser-cta,
+.columns-teaser .columns-teaser-body p.button-container {
+  margin-top: 24px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+@media (width >= 1024px) {
+  .columns-teaser > div {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .columns-teaser .columns-teaser-heading {
+    flex: 0 1 653px;
+  }
+
+  .columns-teaser .columns-teaser-body {
+    flex: 0 1 540px;
+  }
+
+  .columns-teaser .columns-teaser-heading h1,
+  .columns-teaser .columns-teaser-heading h2,
+  .columns-teaser .columns-teaser-heading h3 {
+    line-height: 1.1429;
+  }
+}

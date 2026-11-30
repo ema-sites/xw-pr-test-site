@@ -1,0 +1,55 @@
+/* Brand tokens extracted from https://www.abbvie.com/privacy-center.html (computed styles) */
+:root {
+  /* colors */
+  --brand-navy: #071d49;
+  --brand-blue: #0066f5;
+  --brand-blue-hover: #136ff6;
+  --brand-green: #338700;
+  --brand-light-blue: #f1f3ff;
+  --brand-black: #000;
+  --brand-white: #fff;
+
+  /* fonts — F37 Lineca is AbbVie's licensed, self-hosted face; Roboto loads from Google Fonts */
+  --brand-heading-font: "F37 Lineca", "F37 Lineca Medium", helvetica, arial, sans-serif;
+  --brand-heading-font-book: "F37 Lineca Book", "F37 Lineca", helvetica, arial, sans-serif;
+  --brand-body-font: roboto, "Roboto Regular", roboto-fallback, helvetica, arial, sans-serif;
+
+  /* heading sizes (mobile / tablet first) */
+  --brand-heading-xxl: 40px; /* hero h1 */
+  --brand-heading-xl: 36px; /* teaser title */
+  --brand-heading-l: 30px; /* default-content h2 */
+  --brand-heading-m: 28px; /* media/text h3 */
+  --brand-lead-l: 24px; /* hero subtitle */
+  --brand-lead-m: 20px; /* teaser description */
+
+  /* body sizes */
+  --brand-body-l: 16px;
+  --brand-body-m: 16px;
+  --brand-body-s: 14px;
+  --brand-body-xs: 12px;
+
+  /* layout */
+  --brand-content-max-width: 1330px;
+  --brand-page-gutter: 24px;
+  --brand-section-space: 80px;
+  --brand-nav-height: 88px;
+}
+
+@media (width >= 600px) {
+  :root {
+    --brand-page-gutter: 70px;
+  }
+}
+
+@media (width >= 1024px) {
+  :root {
+    --brand-heading-xxl: 64px;
+    --brand-heading-xl: 56px;
+    --brand-heading-l: 40px;
+    --brand-heading-m: 32px;
+    --brand-lead-l: 32px;
+    --brand-lead-m: 24px;
+    --brand-body-l: 18px;
+    --brand-page-gutter: 55px;
+  }
+}

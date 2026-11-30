@@ -1,0 +1,82 @@
+/* source: media/text rows on abbvie.com/privacy-center — inside the light-blue panel,
+   600px image (cols 1–6) + 497px text (cols 8–12) per row, rows 20px apart */
+.columns-media-text {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.columns-media-text > .columns-media-text-row {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.columns-media-text .columns-media-text-img-col {
+  order: 0;
+  line-height: 0;
+}
+
+.columns-media-text .columns-media-text-img-col p {
+  margin: 0;
+}
+
+.columns-media-text .columns-media-text-text-col {
+  order: 1;
+}
+
+.columns-media-text .columns-media-text-img-col picture,
+.columns-media-text .columns-media-text-img-col img {
+  display: block;
+  width: 100%;
+}
+
+.columns-media-text .columns-media-text-img-col img {
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.columns-media-text .columns-media-text-text-col h2,
+.columns-media-text .columns-media-text-text-col h3 {
+  margin: 0 0 24px;
+  font-family: var(--brand-heading-font);
+  font-size: var(--brand-heading-m);
+  font-weight: 800;
+  line-height: 1.125;
+  letter-spacing: -0.02em;
+}
+
+.columns-media-text .columns-media-text-text-col p {
+  margin: 0 0 30px;
+}
+
+.columns-media-text .columns-media-text-text-col > :last-child {
+  margin-bottom: 0;
+}
+
+.columns-media-text .columns-media-text-text-col ul {
+  margin: 0;
+}
+
+@media (width >= 1024px) {
+  .columns-media-text {
+    gap: 44px;
+  }
+
+  .columns-media-text > .columns-media-text-row {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 20px;
+    align-items: start;
+  }
+
+  .columns-media-text .columns-media-text-img-col {
+    grid-column: 1 / span 6;
+    order: unset;
+  }
+
+  .columns-media-text .columns-media-text-text-col {
+    grid-column: 8 / span 5;
+    order: unset;
+  }
+}
