@@ -1,0 +1,108 @@
+/* source: .hero-container on abbvie.com/privacy-center — full-bleed photo with an
+   80px top-left radius, white panel (40px top-left radius) overlapping its bottom by 112px */
+main > .section.hero-inset-panel-container {
+  padding: 0;
+  margin-bottom: 0;
+}
+
+main > .section.hero-inset-panel-container > .hero-inset-panel-wrapper {
+  max-width: none;
+}
+
+.hero-inset-panel {
+  position: relative;
+  border-top-left-radius: 40px;
+  overflow: hidden;
+}
+
+.hero-inset-panel .hero-inset-panel-media {
+  line-height: 0;
+}
+
+.hero-inset-panel .hero-inset-panel-media > div,
+.hero-inset-panel .hero-inset-panel-media p {
+  margin: 0;
+}
+
+.hero-inset-panel .hero-inset-panel-media picture,
+.hero-inset-panel .hero-inset-panel-media img {
+  display: block;
+  width: 100%;
+}
+
+.hero-inset-panel .hero-inset-panel-media img {
+  height: 300px;
+  object-fit: cover;
+}
+
+.hero-inset-panel .hero-inset-panel-panel {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  min-height: 240px;
+  margin: -64px var(--brand-page-gutter) 0;
+  padding: 48px 24px 64px;
+  background-color: var(--background-color);
+  border-top-left-radius: 24px;
+}
+
+.hero-inset-panel.no-image .hero-inset-panel-panel {
+  margin-top: 0;
+}
+
+.hero-inset-panel .hero-inset-panel-panel > div {
+  max-width: 1015px;
+  margin: 0 auto;
+}
+
+.hero-inset-panel .hero-inset-panel-panel h1 {
+  margin: 0 0 40px;
+  font-size: var(--brand-heading-xxl);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.hero-inset-panel .hero-inset-panel-panel p {
+  margin: 0;
+  font-size: var(--brand-lead-l);
+  font-weight: 300;
+  line-height: 1.25;
+}
+
+@media (width >= 600px) {
+  .hero-inset-panel {
+    border-top-left-radius: 64px;
+  }
+
+  .hero-inset-panel .hero-inset-panel-media img {
+    height: 400px;
+  }
+
+  .hero-inset-panel .hero-inset-panel-panel {
+    margin: -112px var(--brand-page-gutter) 0;
+    padding: 80px 70px 96px;
+    border-top-left-radius: 40px;
+  }
+}
+
+@media (width >= 1024px) {
+  .hero-inset-panel {
+    border-top-left-radius: 80px;
+  }
+
+  .hero-inset-panel .hero-inset-panel-media img {
+    height: 448px;
+  }
+
+  .hero-inset-panel .hero-inset-panel-panel {
+    max-width: 1219px;
+    min-height: 368px;
+    margin: -112px auto 0;
+    padding: 80px 55px 140px;
+  }
+
+  .hero-inset-panel .hero-inset-panel-panel h1 {
+    line-height: 1.0625;
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "variantName": "hero-inset-panel",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "page-opening hero: full-width photo with a white rounded panel overlapping its bottom edge holding the H1 and subtitle",
+    "summary": "Photo band with a white rounded content panel overlapping the image bottom edge"
+  },
+  "contentPattern": {
+    "structure": "row 1: background image; row 2: H1 title, subtitle paragraph, optional CTA",
+    "source": "library /block-collection/hero + blocks/hero/_hero.json",
+    "rows": [
+      {
+        "row": 1,
+        "cells": [
+          "image (background photo, with alt)"
+        ]
+      },
+      {
+        "row": 2,
+        "cells": [
+          "text: H1 title, subtitle paragraph, optional CTA"
+        ]
+      }
+    ]
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Top of landing/hub pages with a single hero photo and a short title/subtitle.",
+  "reuseGuidance": "Use for any hero where the title sits in a panel overlapping the image rather than over it; use hero for text-on-image.",
+  "sourceUrl": "https://www.abbvie.com/privacy-center.html"
+}

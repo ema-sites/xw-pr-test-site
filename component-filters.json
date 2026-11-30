@@ -11,17 +11,23 @@
       "accordion",
       "button",
       "cards",
+      "cards-borderless",
+      "cards-linked-dm",
       "carousel",
       "columns",
+      "columns-media-text",
+      "columns-sidebar-links",
+      "columns-teaser",
       "embed",
-      "fragment",
       "form",
+      "fragment",
       "hero",
+      "hero-inset-panel",
       "image",
       "quote",
       "search",
-      "tabs",
       "table",
+      "tabs",
       "text",
       "title",
       "video"
@@ -34,6 +40,18 @@
     ]
   },
   {
+    "id": "cards-borderless",
+    "components": [
+      "cards-borderless-card"
+    ]
+  },
+  {
+    "id": "cards-linked-dm",
+    "components": [
+      "cards-linked-dm-card"
+    ]
+  },
+  {
     "id": "cards",
     "components": [
       "card"
@@ -43,6 +61,24 @@
     "id": "carousel",
     "components": [
       "carousel-item"
+    ]
+  },
+  {
+    "id": "columns-media-text",
+    "components": [
+      "column"
+    ]
+  },
+  {
+    "id": "columns-sidebar-links",
+    "components": [
+      "column"
+    ]
+  },
+  {
+    "id": "columns-teaser",
+    "components": [
+      "column"
     ]
   },
   {

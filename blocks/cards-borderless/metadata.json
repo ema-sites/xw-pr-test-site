@@ -1,0 +1,27 @@
+{
+  "variantName": "cards-borderless",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": {
+    "purpose": "grid of borderless cards: image, uppercase title, description, text link",
+    "summary": "3-up borderless cards, image on top, uppercase title, text, text link"
+  },
+  "contentPattern": {
+    "structure": "image cell, then text cell with title, description and LEARN MORE link",
+    "source": "library /block-collection/cards + blocks/cards/_cards.json",
+    "rows": [
+      {
+        "row": "1..n (one per card)",
+        "cells": [
+          "image (with alt)",
+          "text: title, description, LEARN MORE link"
+        ]
+      }
+    ]
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Audience/topic navigation cards (3-up on desktop).",
+  "reuseGuidance": "Use cards when bordered tiles are needed.",
+  "sourceUrl": "https://www.abbvie.com/privacy-center.html"
+}

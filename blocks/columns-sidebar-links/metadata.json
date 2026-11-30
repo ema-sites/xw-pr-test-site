@@ -1,0 +1,28 @@
+{
+  "variantName": "columns-sidebar-links",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "intro copy with a narrow helpful-links sidebar",
+    "summary": "Wide text column beside a narrow sidebar with top rule, eyebrow and link list"
+  },
+  "contentPattern": {
+    "structure": "one row, two cells: [intro text | eyebrow paragraph + links]",
+    "source": "library /block-collection/columns + blocks/columns/_columns.json",
+    "rows": [
+      {
+        "row": "1..n",
+        "cells": [
+          "column 1 content (text/image/links)",
+          "column 2 content"
+        ],
+        "notes": "Each row has the same number of cells. section-2: 1 row [intro paragraph | eyebrow \"HELPFUL LINKS\" + Contact Us link]; section-3: 1 row [H2 heading | paragraph + CTA]; section-5: 2 rows [image | H3 + paragraphs/list]."
+      }
+    ]
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Intro paragraph beside a \"Helpful links\" aside.",
+  "reuseGuidance": "Last cell is always treated as the sidebar; first non-link paragraph in it becomes the eyebrow.",
+  "sourceUrl": "https://www.abbvie.com/privacy-center.html"
+}

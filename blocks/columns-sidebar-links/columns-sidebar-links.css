@@ -1,0 +1,64 @@
+/* source: intro grid on abbvie.com/privacy-center — 12-column grid (20px gap),
+   intro text in columns 2–9, "Helpful links" sidebar in columns 11–12 */
+.columns-sidebar-links > div {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.columns-sidebar-links .columns-sidebar-links-main {
+  font-size: var(--brand-body-l);
+  font-weight: 300;
+  line-height: 1.3334;
+}
+
+.columns-sidebar-links .columns-sidebar-links-main p {
+  font-weight: 300;
+}
+
+.columns-sidebar-links .columns-sidebar-links-main > :last-child {
+  margin-bottom: 0;
+}
+
+.columns-sidebar-links .columns-sidebar-links-sidebar {
+  align-self: flex-start;
+  min-width: 160px;
+}
+
+.columns-sidebar-links .columns-sidebar-links-sidebar p {
+  margin: 0;
+}
+
+.columns-sidebar-links .columns-sidebar-links-sidebar p.columns-sidebar-links-eyebrow {
+  margin: 0 0 24px;
+  padding-top: 16px;
+  border-top: 5px solid var(--link-color);
+  color: var(--brand-black);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 16px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.columns-sidebar-links .columns-sidebar-links-sidebar p.button-container {
+  margin-top: 0;
+}
+
+@media (width >= 1024px) {
+  .columns-sidebar-links > div {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 20px;
+  }
+
+  .columns-sidebar-links .columns-sidebar-links-main {
+    grid-column: 2 / span 8;
+    padding: 0 73px 24px;
+  }
+
+  .columns-sidebar-links .columns-sidebar-links-sidebar {
+    grid-column: 11 / span 2;
+    min-width: 0;
+  }
+}
