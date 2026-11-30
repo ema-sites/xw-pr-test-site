@@ -174,13 +174,13 @@
         "component": "text",
         "valueType": "string",
         "name": "imageTitle",
-        "label": "Image Title"
+        "label": "Alt Text (Dynamic Media)"
       },
       {
         "component": "text",
         "valueType": "string",
         "name": "imageAlt",
-        "label": "Alt"
+        "label": "Alt Text (DAM)"
       },
       {
         "component": "richtext",
@@ -188,6 +188,24 @@
         "value": "",
         "label": "Text",
         "valueType": "string"
+      }
+    ]
+  },
+  {
+    "id": "cards-linked-dm-card",
+    "fields": [
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "image",
+        "label": "Linked Image (DM Richtext Fallback)"
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "text",
+        "label": "Text",
+        "value": ""
       }
     ]
   },
@@ -383,13 +401,13 @@
         "component": "text",
         "valueType": "string",
         "name": "imageTitle",
-        "label": "Image Title"
+        "label": "Alt Text (Dynamic Media)"
       },
       {
         "component": "text",
         "valueType": "string",
         "name": "imageAlt",
-        "label": "Alt",
+        "label": "Alt Text (DAM)",
         "value": ""
       },
       {

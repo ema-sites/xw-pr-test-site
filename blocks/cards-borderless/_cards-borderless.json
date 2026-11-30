@@ -46,13 +46,13 @@
           "component": "text",
           "valueType": "string",
           "name": "imageTitle",
-          "label": "Image Title"
+          "label": "Alt Text (Dynamic Media)"
         },
         {
           "component": "text",
           "valueType": "string",
           "name": "imageAlt",
-          "label": "Alt"
+          "label": "Alt Text (DAM)"
         },
         {
           "component": "richtext",

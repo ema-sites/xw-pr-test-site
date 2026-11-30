@@ -12,6 +12,7 @@
       "button",
       "cards",
       "cards-borderless",
+      "cards-linked-dm",
       "carousel",
       "columns",
       "columns-media-text",
@@ -42,6 +43,12 @@
     "id": "cards-borderless",
     "components": [
       "cards-borderless-card"
+    ]
+  },
+  {
+    "id": "cards-linked-dm",
+    "components": [
+      "cards-linked-dm-card"
     ]
   },
   {
