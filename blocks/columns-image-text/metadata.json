@@ -1,0 +1,25 @@
+{
+  "variantName": "columns-image-text",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Light lavender-blue (#f1f3ff) band inset within the page width. Two rows, each a 6-col image on the left and a 5-col text column on the right (H-style title, paragraphs, bulleted list with underlined links).",
+  "contentPattern": "Image and text side by side in a fixed two-column layout, repeated as two rows of one Columns block.",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://privacy.abbvie/",
+  "structure": [
+    [
+      "image team-members-group-discussion",
+      "H2 We honor your choices; 2 paragraphs"
+    ],
+    [
+      "image women-operating-laptop",
+      "H2 Committed to your privacy; p; ul with 3 linked items"
+    ]
+  ],
+  "sectionMetadata": {
+    "style": "light-blue"
+  },
+  "usage": "Image and text side by side, repeated per row (heading, paragraphs, lists).",
+  "reuseGuidance": "Reuse for alternating or stacked image/text pairs; place in a section with a background style when banded."
+}

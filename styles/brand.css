@@ -1,0 +1,94 @@
+/* Brand tokens extracted from https://privacy.abbvie/ (AbbVie Privacy Center) */
+:root {
+  /* colors */
+  --background-color: #fff;
+  --light-color: #f1f3ff;
+  --dark-color: #071d49;
+  --text-color: #071d49;
+  --link-color: #0066f5;
+  --link-hover-color: #071d49;
+  --overlay-background-color: lightgrey;
+  --brand-navy: #071d49;
+  --brand-blue: #0066f5;
+  --brand-blue-light: #a6b5e0;
+  --brand-green: #338700;
+  --brand-surface-highlight: #f1f3ff;
+  --brand-border-container: #a6b5e0;
+  --brand-focus-outline: #0bf;
+
+  /* fonts */
+  --body-font-family: 'Roboto Regular', roboto-fallback, helvetica, arial, sans-serif;
+  --body-font-family-light: 'Roboto Light', roboto-fallback, helvetica, arial, sans-serif;
+  --body-font-family-medium: 'Roboto Medium', roboto-fallback, helvetica, arial, sans-serif;
+  --body-font-family-bold: 'Roboto Bold', roboto-fallback, helvetica, arial, sans-serif;
+  --heading-font-family: 'F37 Lineca Book', helvetica, arial, sans-serif;
+  --heading-font-family-bold: 'F37 Lineca Medium', helvetica, arial, sans-serif;
+  --heading-font-weight: 650;
+
+  /* body sizes (mobile) */
+  --body-font-size-m: 16px;
+  --body-font-size-s: 14px;
+  --body-font-size-xs: 12px;
+  --body-line-height-m: 20px;
+
+  /* heading sizes (mobile) */
+  --heading-font-size-xxl: 36px;
+  --heading-font-size-xl: 32px;
+  --heading-font-size-l: 28px;
+  --heading-font-size-m: 24px;
+  --heading-font-size-s: 20px;
+  --heading-font-size-xs: 18px;
+
+  /* eyebrow and CTA */
+  --eyebrow-font-size: 16px;
+  --eyebrow-line-height: 20px;
+  --eyebrow-letter-spacing: 0.72px;
+  --cta-font-size: 16px;
+  --cta-line-height: 20px;
+  --cta-letter-spacing: 0.96px;
+
+  /* layout */
+  --content-max-width: 1440px;
+  --section-gutter: 20px;
+  --section-spacing: 32px;
+  --highlight-padding-top: 32px;
+  --highlight-padding-bottom: 56px;
+  --highlight-padding-inline: 35px;
+
+  /* nav heights */
+  --nav-height: 88px;
+  --breadcrumbs-height: 34px;
+  --header-height: var(--nav-height);
+}
+
+@media (width >= 900px) {
+  :root {
+    /* body sizes (desktop) */
+    --body-font-size-m: 18px;
+    --body-font-size-s: 16px;
+    --body-font-size-xs: 14px;
+    --body-line-height-m: 24px;
+
+    /* heading sizes (desktop) */
+    --heading-font-size-xxl: 64px;
+    --heading-font-size-xl: 56px;
+    --heading-font-size-l: 48px;
+    --heading-font-size-m: 40px;
+    --heading-font-size-s: 32px;
+    --heading-font-size-xs: 24px;
+
+    /* eyebrow and CTA */
+    --eyebrow-font-size: 12px;
+    --eyebrow-line-height: 16px;
+    --cta-font-size: 14px;
+    --cta-line-height: 20px;
+    --cta-letter-spacing: 0.84px;
+
+    /* layout */
+    --section-gutter: 55px;
+    --section-spacing: 80px;
+    --highlight-padding-top: 80px;
+    --highlight-padding-bottom: 80px;
+    --highlight-padding-inline: 55px;
+  }
+}

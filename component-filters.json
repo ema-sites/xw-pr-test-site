@@ -11,12 +11,17 @@
       "accordion",
       "button",
       "cards",
+      "cards-eyebrow",
       "carousel",
       "columns",
+      "columns-image-text",
+      "columns-teaser",
+      "columns-text-aside",
       "embed",
       "fragment",
       "form",
       "hero",
+      "hero-panel-overlap",
       "image",
       "quote",
       "search",
@@ -34,6 +39,12 @@
     ]
   },
   {
+    "id": "cards-eyebrow",
+    "components": [
+      "cards-eyebrow-card"
+    ]
+  },
+  {
     "id": "cards",
     "components": [
       "card"
@@ -43,6 +54,24 @@
     "id": "carousel",
     "components": [
       "carousel-item"
+    ]
+  },
+  {
+    "id": "columns-image-text",
+    "components": [
+      "column"
+    ]
+  },
+  {
+    "id": "columns-teaser",
+    "components": [
+      "column"
+    ]
+  },
+  {
+    "id": "columns-text-aside",
+    "components": [
+      "column"
     ]
   },
   {

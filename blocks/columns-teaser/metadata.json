@@ -1,0 +1,18 @@
+{
+  "variantName": "columns-teaser",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Small uppercase eyebrow 'PRIVACY CENTER' spanning full width; below it a large headline 'We are transparent.' (word 'transparent.' in green accent) on the left and a larger-type description with an uppercase chevron CTA on the right.",
+  "contentPattern": "Two different pieces of content placed side by side in a fixed 50/50 layout: Columns.",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://privacy.abbvie/",
+  "structure": [
+    [
+      "H2 We are transparent. (accent on 'transparent.')",
+      "p description; link LEARN HOW WE MANAGED PERSONAL INFORMATION -> /privacy-center/privacy-notice.html"
+    ]
+  ],
+  "usage": "Large headline on one side and a description with a CTA link on the other.",
+  "reuseGuidance": "Reuse for 50/50 headline + copy teasers; put only the heading in the first cell and the CTA as the last paragraph of the second."
+}

@@ -1,0 +1,168 @@
+/*
+ * columns-image-text: image (6 of 12 cols) + 1 empty col + text (5 cols), one row per pair.
+ * Values from source computed styles (privacy.abbvie custom-image / custom-title / text-container).
+ */
+
+/* rows: source grid row-gap 20px */
+.columns-image-text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* mobile: image, then text; source spacer row + two 20px gaps = 40px */
+.columns-image-text > div {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* each source cell carries a bottom margin (custom-image / text-container) */
+.columns-image-text > div > div {
+  min-width: 0;
+  margin-bottom: 16px;
+}
+
+/* image */
+.columns-image-text .columns-image-text-img-col {
+  line-height: 0;
+}
+
+.columns-image-text .columns-image-text-img-col picture {
+  display: block;
+}
+
+.columns-image-text .columns-image-text-img-col img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* heading (source custom-title medium-weight h5-size) */
+.columns-image-text .columns-image-text-text-col h2 {
+  margin: 0 0 16px;
+  font-family: var(--heading-font-family-bold);
+  font-size: var(--heading-font-size-s);
+  font-weight: 800;
+  line-height: 24px;
+  letter-spacing: normal;
+  color: var(--text-color);
+}
+
+/* body copy */
+.columns-image-text .columns-image-text-text-col p,
+.columns-image-text .columns-image-text-text-col ul,
+.columns-image-text .columns-image-text-text-col ol {
+  margin: 0 0 30px;
+}
+
+.columns-image-text .columns-image-text-text-col p,
+.columns-image-text .columns-image-text-text-col li {
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-m);
+  font-weight: 400;
+  line-height: var(--body-line-height-m);
+  color: var(--text-color);
+}
+
+.columns-image-text .columns-image-text-text-col > :is(p, ul, ol):last-child,
+.columns-image-text .columns-image-text-text-col > .prosemirror-editor:last-child :is(p, ul, ol) {
+  margin-bottom: 0;
+}
+
+/* bulleted list: square 4px bullet with hanging indent */
+.columns-image-text .columns-image-text-text-col ul {
+  list-style: none;
+  padding: 0 0 0 13px;
+}
+
+.columns-image-text .columns-image-text-text-col ul li {
+  margin: 0 0 0 10px;
+  text-indent: -10px;
+}
+
+.columns-image-text .columns-image-text-text-col ul li:not(:last-child) {
+  margin-bottom: 10px;
+}
+
+.columns-image-text .columns-image-text-text-col ul li::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 4px;
+  margin-right: 6px;
+  border-radius: 1px;
+  background-color: var(--text-color);
+  transform: translateY(-50%);
+}
+
+/* links: 2px blue underline that fills the background on hover */
+main .columns-image-text .columns-image-text-text-col a:any-link {
+  padding: 0 2px 3px;
+  color: var(--text-color);
+  font: inherit;
+  text-decoration: none;
+  background-image: linear-gradient(var(--link-color) 50%, var(--link-color) 0);
+  background-position: 0 100%;
+  background-repeat: repeat-x;
+  background-size: 2px 2px;
+  transition: background-size 0.1s, color 0.1s;
+}
+
+main .columns-image-text .columns-image-text-text-col a:any-link:hover,
+main .columns-image-text .columns-image-text-text-col a:any-link:focus {
+  background-size: 100% 100%;
+  color: var(--background-color);
+}
+
+main .columns-image-text .columns-image-text-text-col a:any-link:active {
+  opacity: 0.5;
+}
+
+@media (width >= 900px) {
+  /* desktop: 12-col grid, 20px gutters (1220px content -> 600px image, 497px text) */
+  .columns-image-text > div {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 20px;
+    align-items: start;
+  }
+
+  .columns-image-text > div > div {
+    grid-column: 1 / -1;
+    margin-bottom: 24px;
+  }
+
+  .columns-image-text > div > .columns-image-text-img-col {
+    grid-column: 1 / span 6;
+  }
+
+  .columns-image-text > div:has(> .columns-image-text-img-col) > .columns-image-text-text-col {
+    grid-column: 8 / span 5;
+  }
+
+  .columns-image-text .columns-image-text-text-col h2 {
+    margin-bottom: 24px;
+    line-height: 36px;
+    letter-spacing: -0.64px;
+  }
+
+  .columns-image-text .columns-image-text-text-col ul {
+    padding-left: 18px;
+  }
+
+  .columns-image-text .columns-image-text-text-col ul li {
+    margin-left: 13px;
+    text-indent: -13px;
+  }
+
+  .columns-image-text .columns-image-text-text-col ul li:not(:last-child) {
+    margin-bottom: 12px;
+  }
+
+  .columns-image-text .columns-image-text-text-col ul li::before {
+    width: 6px;
+    height: 6px;
+    margin-right: 7px;
+  }
+}

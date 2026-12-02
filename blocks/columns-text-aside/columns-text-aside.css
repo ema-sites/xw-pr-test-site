@@ -1,0 +1,82 @@
+/* columns-text-aside: wide light intro copy beside a narrow "helpful links" aside.
+ * Values from https://privacy.abbvie/ computed styles (12-col grid, 20px column gap). */
+
+/* mobile (source: stacked, empty spacer row above the copy, 20px grid row gaps) */
+.columns-text-aside {
+  padding: 20px 0 16px;
+  text-rendering: optimizespeed;
+}
+
+.columns-text-aside > div {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.columns-text-aside .columns-text-aside-main {
+  font-family: var(--body-font-family-light);
+  font-size: var(--body-font-size-m);
+  font-weight: 300;
+  line-height: var(--body-line-height-m);
+  color: var(--text-color);
+}
+
+.columns-text-aside .columns-text-aside-main p {
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+.columns-text-aside .columns-text-aside-aside p {
+  margin: 0;
+}
+
+/* aside eyebrow with blue divider rule */
+.columns-text-aside .columns-text-aside-aside .columns-text-aside-eyebrow {
+  margin: 0 0 16px;
+  padding: 16px 0 0;
+  border-top: 5px solid var(--brand-blue);
+  color: rgb(0 0 0);
+  font-family: var(--body-font-family-bold);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 20px;
+  letter-spacing: 0.64px;
+  text-transform: uppercase;
+}
+
+/* desktop: copy spans grid cols 2-9 (inset one sub-column each side), aside spans cols 11-12 */
+@media (width >= 900px) {
+  .columns-text-aside {
+    padding: 0 0 24px;
+  }
+
+  .columns-text-aside > div {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 20px;
+    align-items: start;
+  }
+
+  .columns-text-aside .columns-text-aside-main {
+    grid-column: 2 / span 8;
+    padding: 0 calc(100% / 12);
+  }
+
+  .columns-text-aside .columns-text-aside-aside {
+    grid-column: 11 / span 2;
+  }
+
+  .columns-text-aside.columns-text-aside-1-cols .columns-text-aside-main {
+    grid-column: 2 / span 10;
+  }
+
+  .columns-text-aside .columns-text-aside-aside .columns-text-aside-eyebrow {
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0.56px;
+    margin-bottom: 24px;
+  }
+}

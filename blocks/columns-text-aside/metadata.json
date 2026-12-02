@@ -1,0 +1,18 @@
+{
+  "variantName": "columns-text-aside",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Grid: wide intro paragraph (8 cols) on the left, narrow aside (2 cols) on the right with a blue top-rule eyebrow 'HELPFUL LINKS' and a 'Contact Us' chevron link.",
+  "contentPattern": "Fixed pair of different content side by side (body copy and a link sidebar) that never wraps into a list: Columns.",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://privacy.abbvie/",
+  "structure": [
+    [
+      "p intro paragraph",
+      "p HELPFUL LINKS (eyebrow); link Contact Us -> /contact-center.html"
+    ]
+  ],
+  "usage": "Intro body copy beside a narrow sidebar of helpful links (eyebrow + link list).",
+  "reuseGuidance": "Reuse for any wide-text plus small link-aside pair; keep the aside in the last cell."
+}

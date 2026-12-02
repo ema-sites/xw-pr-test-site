@@ -1,0 +1,26 @@
+{
+  "variantName": "cards-eyebrow",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Three equal cards in a row: photo on top, small bold uppercase title, light body text, uppercase 'LEARN MORE' chevron link. No card borders or backgrounds.",
+  "contentPattern": "Repeating look-alike items that each link to a detail page and wrap responsively: Cards.",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://privacy.abbvie/",
+  "structure": [
+    [
+      "image",
+      "H3 title; p text; link LEARN MORE"
+    ],
+    [
+      "image",
+      "..."
+    ],
+    [
+      "image",
+      "..."
+    ]
+  ],
+  "usage": "Grid of look-alike cards: image, small uppercase title, short text and a Learn more link.",
+  "reuseGuidance": "Reuse for 3-up linked teaser grids; one row per card, image in the first cell."
+}
