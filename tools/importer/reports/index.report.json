@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://privacy.abbvie/",
+  "path": "index",
+  "timestamp": "2026-12-02T22:28:51.544Z",
+  "title": "Privacy Center | AbbVie",
+  "template": "home",
+  "blocks": [
+    "hero-panel-overlap",
+    "columns-text-aside",
+    "columns-teaser",
+    "cards-eyebrow",
+    "columns-image-text"
+  ],
+  "importScript": "288ff474f2d2"
+}

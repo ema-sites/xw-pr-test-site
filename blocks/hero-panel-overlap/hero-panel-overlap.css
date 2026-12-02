@@ -1,0 +1,160 @@
+/*
+ * hero-panel-overlap
+ * Source: privacy.abbvie hero-container (overlay-height-short, large-radius section).
+ * Breakpoints follow the source: base < 744px, tablet >= 744px, desktop >= 1024px.
+ */
+
+/* source hero section has no bottom margin: the next section starts right below the panel */
+main > .section.hero-panel-overlap-container {
+  margin-bottom: 0;
+}
+
+/* full-bleed hero, capped at the source section width (1440px), no gutters */
+.hero-panel-overlap-container .hero-panel-overlap-wrapper {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 0;
+}
+
+.hero-panel-overlap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-top-left-radius: 32px;
+  overflow: clip;
+}
+
+/* image row */
+.hero-panel-overlap .hero-panel-overlap-media {
+  height: 216px;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.hero-panel-overlap .hero-panel-overlap-media > div,
+.hero-panel-overlap .hero-panel-overlap-media picture {
+  display: block;
+  height: 100%;
+}
+
+.hero-panel-overlap .hero-panel-overlap-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+
+/* white panel overlapping the bottom of the image */
+.hero-panel-overlap .hero-panel-overlap-panel {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  margin: -48px 20px 0;
+  padding: 32px 20px 0;
+  border-top-left-radius: 24px;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.hero-panel-overlap.no-image .hero-panel-overlap-panel {
+  margin-top: 0;
+}
+
+.hero-panel-overlap .hero-panel-overlap-panel > div {
+  min-height: 120px;
+}
+
+/* heading: source custom-title h1-size (title block 16px margin + 16px separator) */
+.hero-panel-overlap .hero-panel-overlap-panel h1 {
+  margin: 0 0 32px;
+  color: var(--text-color);
+  font-family: var(--heading-font-family-bold);
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 34px;
+  letter-spacing: normal;
+}
+
+/* subtitle: source text-container body-unica-32-reg light-font */
+.hero-panel-overlap .hero-panel-overlap-panel p:not(.button-container) {
+  margin: 0 0 16px;
+  color: var(--text-color);
+  font-family: var(--body-font-family-light);
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 26px;
+  letter-spacing: normal;
+}
+
+@media (width >= 744px) {
+  .hero-panel-overlap {
+    border-top-left-radius: 64px;
+  }
+
+  .hero-panel-overlap .hero-panel-overlap-media {
+    height: 368px;
+  }
+
+  .hero-panel-overlap .hero-panel-overlap-panel {
+    margin: -64px 70px 0;
+    padding: 56px 70px 0;
+    border-top-left-radius: 40px;
+  }
+
+  .hero-panel-overlap .hero-panel-overlap-panel > div {
+    min-height: 260px;
+  }
+
+  .hero-panel-overlap .hero-panel-overlap-panel h1 {
+    margin-bottom: 40px;
+    font-size: 40px;
+    line-height: 44px;
+  }
+
+  .hero-panel-overlap .hero-panel-overlap-panel p:not(.button-container) {
+    font-size: 24px;
+    line-height: 30px;
+  }
+}
+
+@media (width >= 1024px) {
+  .hero-panel-overlap {
+    border-top-left-radius: 80px;
+  }
+
+  .hero-panel-overlap .hero-panel-overlap-media {
+    height: 448px;
+  }
+
+  /* panel spans 11 of 12 columns of a 1330px (max) container with 55px side gutters */
+  .hero-panel-overlap .hero-panel-overlap-panel {
+    width: calc(min(100% - 110px, 1330px) * 11 / 12);
+    margin: -112px auto 0;
+    padding: 80px 55px 0;
+  }
+
+  .hero-panel-overlap .hero-panel-overlap-panel > div {
+    min-height: 288px;
+  }
+
+  /* text spans 11 of 12 columns, centred in the panel */
+  .hero-panel-overlap .hero-panel-overlap-panel h1,
+  .hero-panel-overlap .hero-panel-overlap-panel p:not(.button-container) {
+    width: calc(100% * 11 / 12);
+    margin-inline: auto;
+  }
+
+  .hero-panel-overlap .hero-panel-overlap-panel h1 {
+    font-size: 64px;
+    line-height: 68px;
+    letter-spacing: -1.28px;
+  }
+
+  .hero-panel-overlap .hero-panel-overlap-panel p:not(.button-container) {
+    margin-bottom: 24px;
+    font-size: 32px;
+    line-height: 40px;
+  }
+}

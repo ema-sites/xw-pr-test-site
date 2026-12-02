@@ -1,0 +1,20 @@
+{
+  "variantName": "hero-panel-overlap",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Full-width photo (man with children on rocks) with large radius; a white panel overlaps the bottom edge of the image holding the H1 and a large light subtitle. Photo background belongs to the hero block, so the section is not colored.",
+  "contentPattern": "Photo background with overlaid heading panel is a hero component.",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://privacy.abbvie/",
+  "structure": [
+    [
+      "image: man-holding-childrens-hand.jpg"
+    ],
+    [
+      "H1 Welcome to our Privacy Center; p We are committed to the ethical use of personal data."
+    ]
+  ],
+  "usage": "Top-of-page hero with a full-width photo and a white heading panel overlapping its lower edge.",
+  "reuseGuidance": "Use once per page, as the first block; for heroes with text on the image use a different variant."
+}

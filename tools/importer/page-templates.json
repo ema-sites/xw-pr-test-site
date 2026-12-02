@@ -1,0 +1,131 @@
+{
+  "templates": [
+    {
+      "name": "home",
+      "urls": [
+        "https://privacy.abbvie/"
+      ],
+      "representativeUrl": "https://privacy.abbvie/",
+      "description": "AbbVie Privacy Center home page",
+      "blocks": [
+        {
+          "name": "hero-panel-overlap",
+          "instances": [
+            ".hero-container.block"
+          ]
+        },
+        {
+          "name": "columns-text-aside",
+          "instances": [
+            ".grid-container-inner:has(> .grid-cols-8.text-container-container)"
+          ]
+        },
+        {
+          "name": "columns-teaser",
+          "instances": [
+            ".teaser.block .teaser-content"
+          ]
+        },
+        {
+          "name": "cards-eyebrow",
+          "instances": [
+            ".grid-container-inner:has(> .custom-image-container.eyebrow-text-container.cta-container)"
+          ]
+        },
+        {
+          "name": "columns-image-text",
+          "instances": [
+            ".grid-container-inner:has(> .grid-cols-6.custom-image-container)"
+          ]
+        }
+      ],
+      "urlPattern": "/",
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero",
+          "selector": [
+            ".section.hero-container-container",
+            "#main-content > div.section.abbvie-container.content-wide.large-radius.container-full-width.height-default.no-bottom-margin.hero-container-container.custom-title-container.separator-container.text-container-container"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-panel-overlap"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Intro with helpful links",
+          "selector": [
+            ".section.grid-container:has(> .grid-container-inner > .grid-cols-8.text-container-container)",
+            "#main-content > div.section.abbvie-container.grid-container.content-regular:nth-of-type(2)"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-text-aside"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "We are transparent teaser",
+          "selector": [
+            ".section.teaser-container",
+            "#main-content > div.section.abbvie-container.content-wide.no-bottom-margin.teaser-container"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-teaser"
+          ],
+          "defaultContent": [
+            ".teaser.block .teaser-eyebrow"
+          ]
+        },
+        {
+          "id": "section-4",
+          "name": "Audience cards",
+          "selector": [
+            ".section.grid-container:has(> .grid-container-inner > .custom-image-container.eyebrow-text-container)",
+            "#main-content > div.section.abbvie-container.grid-container.content-regular:nth-of-type(4)"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-eyebrow"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-5",
+          "name": "Choices and commitment",
+          "selector": [
+            ".section.grid-container.bg-f1f3ff",
+            "#main-content > div.section.abbvie-container.grid-container.regular-padding.padding-bottom.bg-f1f3ff.content-regular"
+          ],
+          "style": "light-blue",
+          "blocks": [
+            "columns-image-text"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-6",
+          "name": "We prioritize your security",
+          "selector": [
+            ".section.container-medium.custom-title-container",
+            "#main-content > div.section.abbvie-container.content-regular.container-medium.height-short.no-bottom-margin.custom-title-container.separator-container.text-container-container"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": [
+            ".section.container-medium.custom-title-container > .custom-title-wrapper",
+            ".section.container-medium.custom-title-container > .text-container-wrapper"
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "projectType": "xwalk"
+  }
+}

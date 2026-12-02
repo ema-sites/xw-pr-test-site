@@ -1,0 +1,95 @@
+/* columns-teaser: source .teaser .teaser-content (privacy.abbvie) */
+
+/* mobile: single column, headline above description + CTA */
+.columns-teaser > div {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+}
+
+.columns-teaser > div > div {
+  min-width: 0;
+}
+
+/* headline (source .teaser-title: F37 Lineca Medium 800, 28/32) */
+.columns-teaser .columns-teaser-headline h1,
+.columns-teaser .columns-teaser-headline h2,
+.columns-teaser .columns-teaser-headline h3,
+.columns-teaser .columns-teaser-headline h4,
+.columns-teaser .columns-teaser-headline h5,
+.columns-teaser .columns-teaser-headline h6 {
+  margin: 0;
+  color: var(--text-color);
+  font-family: var(--heading-font-family-bold);
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 32px;
+  letter-spacing: normal;
+}
+
+.columns-teaser .columns-teaser-accent {
+  color: var(--brand-green);
+}
+
+/* description (source .teaser-description p: Roboto Regular 18/22) */
+.columns-teaser .columns-teaser-body p {
+  margin: 0;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 18px;
+  line-height: 22px;
+}
+
+/* CTA paragraph (source .button-container: margin-top 16px) */
+.columns-teaser .columns-teaser-body p.columns-teaser-cta {
+  margin: 16px 0 0;
+  font-size: var(--cta-font-size);
+  line-height: var(--cta-line-height);
+}
+
+.columns-teaser .columns-teaser-cta a {
+  display: inline-flex;
+  align-items: center;
+}
+
+@media (width >= 900px) {
+  /* source: 12-column grid, 24px gap, cells top-aligned; headline cols 1-6, body cols 8-12 */
+  .columns-teaser > div {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+  }
+
+  .columns-teaser > div > div {
+    grid-column: 1 / -1;
+  }
+
+  .columns-teaser > div > .columns-teaser-headline {
+    grid-column: 1 / span 6;
+  }
+
+  .columns-teaser > div > .columns-teaser-body {
+    grid-column: 8 / span 5;
+  }
+
+  .columns-teaser .columns-teaser-headline h1,
+  .columns-teaser .columns-teaser-headline h2,
+  .columns-teaser .columns-teaser-headline h3,
+  .columns-teaser .columns-teaser-headline h4,
+  .columns-teaser .columns-teaser-headline h5,
+  .columns-teaser .columns-teaser-headline h6 {
+    font-size: 56px;
+    line-height: 64px;
+    letter-spacing: -1.12px;
+  }
+
+  .columns-teaser .columns-teaser-body p {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .columns-teaser .columns-teaser-body p.columns-teaser-cta {
+    margin-top: 24px;
+  }
+}
