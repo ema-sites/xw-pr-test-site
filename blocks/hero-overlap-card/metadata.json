@@ -1,0 +1,20 @@
+{
+  "variantName": "hero-overlap-card",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Photo banner with white content card overlapping the bottom edge of the image (not text over image)",
+  "contentPattern": "Prominent top-of-page photo with overlaid/overlapping headline card: a hero.",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://privacy.abbvie/",
+  "blockStructure": [
+    [
+      "Background image"
+    ],
+    [
+      "Title (H1), subheading, optional CTA"
+    ]
+  ],
+  "usage": "Top-of-page banner: a full-width photo with a content card (H1, subtitle, optional CTA) overlapping the bottom edge of the image.",
+  "reuseGuidance": "Use when the headline sits in a solid card overlapping the photo. For text placed directly over an image, use the base hero block."
+}

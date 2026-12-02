@@ -24,13 +24,24 @@
       "table",
       "text",
       "title",
-      "video"
+      "video",
+      "hero-overlap-card",
+      "columns-sidebar",
+      "columns-teaser",
+      "cards-image-link",
+      "columns-media"
     ]
   },
   {
     "id": "accordion",
     "components": [
       "accordion-item"
+    ]
+  },
+  {
+    "id": "cards-image-link",
+    "components": [
+      "cards-image-link-item"
     ]
   },
   {
@@ -43,6 +54,24 @@
     "id": "carousel",
     "components": [
       "carousel-item"
+    ]
+  },
+  {
+    "id": "columns-media",
+    "components": [
+      "column"
+    ]
+  },
+  {
+    "id": "columns-sidebar",
+    "components": [
+      "column"
+    ]
+  },
+  {
+    "id": "columns-teaser",
+    "components": [
+      "column"
     ]
   },
   {

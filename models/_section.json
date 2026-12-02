@@ -59,7 +59,12 @@
         "table",
         "text",
         "title",
-        "video"
+        "video",
+        "hero-overlap-card",
+        "columns-sidebar",
+        "columns-teaser",
+        "cards-image-link",
+        "columns-media"
       ]
     }
   ]

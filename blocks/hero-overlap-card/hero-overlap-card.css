@@ -1,0 +1,96 @@
+/* hero-overlap-card: values measured from abbvie.com/privacy-center.html (.hero-container.block) */
+
+/* full-bleed: drop the global section max-width and gutter for this block */
+main .section .hero-overlap-card-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.hero-overlap-card {
+  position: relative;
+  border-radius: 32px 0 0;
+  overflow: hidden;
+}
+
+.hero-overlap-card .hero-overlap-card-media picture,
+.hero-overlap-card .hero-overlap-card-media img {
+  display: block;
+  width: 100%;
+}
+
+.hero-overlap-card .hero-overlap-card-media img {
+  height: 216px;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+
+.hero-overlap-card .hero-overlap-card-content {
+  position: relative;
+  padding: 0 20px;
+}
+
+/* white card overlapping the photo; bottom padding = source text-container margin */
+.hero-overlap-card .hero-overlap-card-card {
+  position: relative;
+  min-height: 120px;
+  margin-top: -48px;
+  padding: 32px 20px 16px;
+  border-radius: 24px 0 0;
+  background-color: var(--background-color);
+  box-sizing: border-box;
+}
+
+/* margin-bottom = source heading margin (16px) + 16px separator block */
+.hero-overlap-card .hero-overlap-card-card h1 {
+  margin: 0 0 32px;
+  font-family: var(--brand-heading-font);
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 34px;
+  letter-spacing: normal;
+  color: var(--brand-navy);
+}
+
+.hero-overlap-card .hero-overlap-card-card p {
+  margin: 0;
+  font-family: var(--brand-body-light-font);
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 26px;
+  color: var(--brand-navy);
+}
+
+@media (width >= 900px) {
+  .hero-overlap-card {
+    border-radius: 80px 0 0;
+  }
+
+  .hero-overlap-card .hero-overlap-card-media img {
+    height: 448px;
+  }
+
+  .hero-overlap-card .hero-overlap-card-content {
+    padding: 0 calc(2 * var(--brand-gutter));
+  }
+
+  /* left/right padding = 55px card padding + 46px source text-column offset */
+  .hero-overlap-card .hero-overlap-card-card {
+    min-height: 368px;
+    margin-top: -112px;
+    padding: 80px 103px 24px 101px;
+    border-radius: 40px 0 0;
+  }
+
+  /* margin-bottom = source heading margin (24px) + 16px separator block */
+  .hero-overlap-card .hero-overlap-card-card h1 {
+    margin-bottom: 40px;
+    font-size: 64px;
+    line-height: 68px;
+    letter-spacing: -1.28px;
+  }
+
+  .hero-overlap-card .hero-overlap-card-card p {
+    font-size: 32px;
+    line-height: 40px;
+  }
+}

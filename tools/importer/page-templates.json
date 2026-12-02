@@ -1,0 +1,123 @@
+{
+  "templates": [
+    {
+      "name": "home",
+      "urls": [
+        "https://privacy.abbvie/"
+      ],
+      "representativeUrl": "https://privacy.abbvie/",
+      "description": "AbbVie Privacy Center home page",
+      "blocks": [
+        {
+          "name": "hero-overlap-card",
+          "instances": [
+            ".hero-container.block"
+          ]
+        },
+        {
+          "name": "columns-sidebar",
+          "instances": [
+            ".grid-container.content-regular:has(.eyebrow-text.divider)"
+          ]
+        },
+        {
+          "name": "columns-teaser",
+          "instances": [
+            ".teaser.block"
+          ]
+        },
+        {
+          "name": "cards-image-link",
+          "instances": [
+            ".grid-container.content-regular:has(.grid-cols-4.custom-image-container)"
+          ]
+        },
+        {
+          "name": "columns-media",
+          "instances": [
+            ".grid-container.bg-f1f3ff"
+          ]
+        }
+      ],
+      "urlPattern": "/",
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero",
+          "selector": [
+            ".hero-container-container"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-overlap-card"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Intro with helpful links",
+          "selector": [
+            ".grid-container.content-regular:has(.eyebrow-text.divider)"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-sidebar"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "We are transparent teaser",
+          "selector": [
+            ".teaser-container"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-teaser"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-4",
+          "name": "Audience cards",
+          "selector": [
+            ".grid-container.content-regular:has(.grid-cols-4.custom-image-container)"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-image-link"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-5",
+          "name": "Choices and commitment",
+          "selector": [
+            ".grid-container.bg-f1f3ff"
+          ],
+          "style": "light-blue",
+          "blocks": [
+            "columns-media"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-6",
+          "name": "We prioritize your security",
+          "selector": [
+            ".container-medium.custom-title-container"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": [
+            ".container-medium.custom-title-container .custom-title",
+            ".container-medium.custom-title-container .text-container"
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "projectType": "xwalk"
+  }
+}

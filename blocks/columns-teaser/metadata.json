@@ -1,0 +1,19 @@
+{
+  "variantName": "columns-teaser",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Eyebrow + oversized heading on the left, lead paragraph + CTA on the right",
+  "contentPattern": "Two different contents side by side in a fixed 2-column split (hint: block, 2x1 layout).",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://privacy.abbvie/",
+  "blockStructure": [
+    [
+      "Column 1 content",
+      "Column 2 content"
+    ],
+    "additional rows with same cell count"
+  ],
+  "usage": "Intro teaser: eyebrow + large heading in the left cell, lead paragraph + CTA link in the right cell.",
+  "reuseGuidance": "Use for a two-cell heading/lead split. Put the eyebrow as a short paragraph directly above the heading."
+}

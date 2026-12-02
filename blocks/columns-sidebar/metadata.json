@@ -1,0 +1,19 @@
+{
+  "variantName": "columns-sidebar",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Wide text column with a narrow right sidebar of eyebrow + links under a blue top rule",
+  "contentPattern": "Fixed set of two different contents side by side that never wraps (hint: block, 2x1 layout).",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://privacy.abbvie/",
+  "blockStructure": [
+    [
+      "Column 1 content",
+      "Column 2 content"
+    ],
+    "additional rows with same cell count"
+  ],
+  "usage": "Main text column with a narrow right sidebar holding an eyebrow label and a short list of links (e.g. \"Helpful links\").",
+  "reuseGuidance": "Use for an unequal main/aside split. First cell is the wide main content, second cell is the sidebar. For equal columns use the base columns block."
+}

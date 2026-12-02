@@ -1,0 +1,19 @@
+{
+  "variantName": "columns-media",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Alternating rows of large image beside a text column inside an inset panel",
+  "contentPattern": "Side-by-side image and text layout in a fixed 2-column grid (hint: block, 2x2 layout); each row a columns row.",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://privacy.abbvie/",
+  "blockStructure": [
+    [
+      "Column 1 content",
+      "Column 2 content"
+    ],
+    "additional rows with same cell count"
+  ],
+  "usage": "Stacked rows of a large image beside a text column (heading, paragraphs, lists, inline links), typically inside a tinted section.",
+  "reuseGuidance": "One block row per image/text pair; image can be in either cell. For text-only splits use columns-teaser or columns-sidebar."
+}
