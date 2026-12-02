@@ -1,0 +1,109 @@
+/* cards-image-link: borderless image cards (values from source computed styles) */
+
+/* mobile base: single column, 20px row gap */
+.cards-image-link ul:has(.cards-image-link-card-body) {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.cards-image-link li:has(.cards-image-link-card-body) {
+  margin: 0;
+  padding: 0;
+}
+
+/* image: cover at source ratio 430x286 (350x233 mobile) */
+.cards-image-link .cards-image-link-card-image {
+  margin: 0 0 16px;
+  line-height: 0;
+}
+
+.cards-image-link .cards-image-link-card-image picture {
+  display: block;
+}
+
+.cards-image-link .cards-image-link-card-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 430 / 286;
+  object-fit: cover;
+}
+
+/* title: Roboto Bold uppercase, black */
+.cards-image-link .cards-image-link-card-body h3 {
+  margin: 0 0 16px;
+  font-family: var(--brand-body-bold-font);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 20px;
+  letter-spacing: 0.64px;
+  text-transform: uppercase;
+  color: var(--brand-black);
+}
+
+/* description: Roboto Light, navy */
+.cards-image-link .cards-image-link-card-body p {
+  margin: 0 0 16px;
+  font-family: var(--brand-body-light-font);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 20px;
+  color: var(--brand-navy);
+}
+
+/* CTA paragraph + link (global a.button supplies the blue uppercase chevron look) */
+.cards-image-link .cards-image-link-card-body p.button-container {
+  display: block;
+  margin: 0 0 16px;
+  line-height: 20px;
+}
+
+main .cards-image-link a.button:any-link {
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.96px;
+}
+
+/* tablet: two columns, desktop title/CTA sizing and 24px rhythm */
+@media (width >= 744px) {
+  .cards-image-link .cards-image-link-card-image {
+    margin-bottom: 24px;
+  }
+
+  .cards-image-link ul:has(.cards-image-link-card-body) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cards-image-link .cards-image-link-card-body h3 {
+    margin-bottom: 24px;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0.56px;
+  }
+
+  .cards-image-link .cards-image-link-card-body p,
+  .cards-image-link .cards-image-link-card-body p.button-container {
+    margin-bottom: 24px;
+  }
+
+  main .cards-image-link a.button:any-link {
+    font-size: 14px;
+    letter-spacing: 0.84px;
+  }
+}
+
+/* desktop: three columns (430px each at 1440, 20px gaps), 18/24 body copy */
+@media (width >= 900px) {
+  .cards-image-link ul:has(.cards-image-link-card-body) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .cards-image-link .cards-image-link-card-body p {
+    font-size: 18px;
+    line-height: 24px;
+  }
+}

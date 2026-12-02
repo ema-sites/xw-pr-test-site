@@ -1,0 +1,19 @@
+{
+  "variantName": "cards-image-link",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Borderless cards: landscape image, uppercase small title, body text, chevron Learn more link",
+  "contentPattern": "Repeating look-alike items that each link to a detail page and wrap responsively: Cards.",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://privacy.abbvie/",
+  "blockStructure": [
+    [
+      "Image",
+      "Text: title, description, CTA link"
+    ],
+    "one row per card"
+  ],
+  "usage": "Grid of borderless cards, each with a landscape image, a short title, body text and a \"Learn more\" link to a detail page.",
+  "reuseGuidance": "One row per card: image cell, then text cell (title, description, CTA link last). For bordered generic cards use the base cards block."
+}

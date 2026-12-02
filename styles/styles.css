@@ -1,3 +1,5 @@
+@import url('brand.css');
+
 /*
  * Copyright 2020 Adobe. All rights reserved.
  * This file is licensed to you under the Apache License, Version 2.0 (the "License");
@@ -13,29 +15,33 @@
 :root {
   /* colors */
   --background-color: white;
-  --light-color: #f8f8f8;
-  --dark-color: #505050;
-  --text-color: #131313;
-  --link-color: #3b63fb;
-  --link-hover-color: #1d3ecf;
-  --overlay-background-color:lightgrey;
+  --light-color: var(--brand-light-blue);
+  --dark-color: var(--brand-navy);
+  --text-color: var(--brand-navy);
+  --link-color: var(--brand-blue);
+  --link-hover-color: var(--brand-navy);
+  --overlay-background-color: lightgrey;
 
   /* fonts */
-  --body-font-family: roboto, roboto-fallback, sans-serif;
-  --heading-font-family: roboto-condensed, roboto-condensed-fallback, sans-serif;
+  --body-font-family: var(--brand-body-font);
+  --heading-font-family: var(--brand-heading-font);
 
   /* body sizes */
-  --body-font-size-m: 22px;
-  --body-font-size-s: 19px;
-  --body-font-size-xs: 17px;
+  --body-font-size-m: 18px;
+  --body-font-size-s: 16px;
+  --body-font-size-xs: 14px;
 
-  /* heading sizes */
-  --heading-font-size-xxl: 55px;
-  --heading-font-size-xl: 44px;
-  --heading-font-size-l: 34px;
-  --heading-font-size-m: 27px;
-  --heading-font-size-s: 24px;
-  --heading-font-size-xs: 22px;
+  /* heading sizes (mobile) */
+  --heading-font-size-xxl: 36px;
+  --heading-font-size-xl: 28px;
+  --heading-font-size-l: 24px;
+  --heading-font-size-m: 20px;
+  --heading-font-size-s: 18px;
+  --heading-font-size-xs: 16px;
+
+  /* layout */
+  --section-gutter: 20px;
+  --section-spacing: 32px;
 
   /* nav heights */
   --nav-height: 64px;
@@ -45,8 +51,8 @@
 
 /* fallback fonts */
 @font-face {
-  font-family: roboto-condensed-fallback;
-  size-adjust: 88.82%;
+  font-family: "f37-lineca-fallback";
+  size-adjust: 96%;
   src: local('Arial');
 }
 
@@ -63,13 +69,17 @@
     --body-font-size-s: 16px;
     --body-font-size-xs: 14px;
 
-    /* heading sizes */
-    --heading-font-size-xxl: 45px;
-    --heading-font-size-xl: 36px;
-    --heading-font-size-l: 28px;
-    --heading-font-size-m: 22px;
+    /* heading sizes (desktop, from source) */
+    --heading-font-size-xxl: 64px;
+    --heading-font-size-xl: 40px;
+    --heading-font-size-l: 32px;
+    --heading-font-size-m: 24px;
     --heading-font-size-s: 20px;
     --heading-font-size-xs: 18px;
+
+    /* layout */
+    --section-gutter: var(--brand-gutter);
+    --section-spacing: var(--brand-section-spacing);
   }
 }
 
@@ -80,7 +90,7 @@ body {
   color: var(--text-color);
   font-family: var(--body-font-family);
   font-size: var(--body-font-size-m);
-  line-height: 1.6;
+  line-height: 24px;
 }
 
 body.appear {
@@ -113,16 +123,24 @@ h3,
 h4,
 h5,
 h6 {
-  margin-top: 0.8em;
-  margin-bottom: 0.25em;
+  margin-top: 0;
+  margin-bottom: 24px;
   font-family: var(--heading-font-family);
-  font-weight: 600;
-  line-height: 1.25;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--text-color);
   scroll-margin: 40px;
 }
 
 h1 { font-size: var(--heading-font-size-xxl); }
-h2 { font-size: var(--heading-font-size-xl); }
+
+h2 {
+  font-family: var(--brand-heading-book-font);
+  font-size: var(--heading-font-size-xl);
+  font-weight: 650;
+}
+
 h3 { font-size: var(--heading-font-size-l); }
 h4 { font-size: var(--heading-font-size-m); }
 h5 { font-size: var(--heading-font-size-s); }
@@ -134,8 +152,16 @@ ol,
 ul,
 pre,
 blockquote {
-  margin-top: 0.8em;
-  margin-bottom: 0.25em;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+ul {
+  padding-left: 18px;
+}
+
+li {
+  margin: 0 0 12px 13px;
 }
 
 code,
@@ -171,11 +197,83 @@ a:any-link {
 
 a:hover {
   color: var(--link-hover-color);
-  text-decoration: underline;
 }
 
-/* buttons */
-a.button:any-link,
+/* inline text links: blue underline bar that fills on hover */
+main p a:any-link:not(.button),
+main li a:any-link:not(.button) {
+  padding: 0 2px 3px;
+  color: var(--text-color);
+  background-image: linear-gradient(var(--brand-blue) 50%, var(--brand-blue) 0);
+  background-position: 0 100%;
+  background-repeat: repeat-x;
+  background-size: 2px 2px;
+  transition: background-size 0.1s, color 0.1s;
+}
+
+main p a:any-link:not(.button):hover,
+main li a:any-link:not(.button):hover,
+main p a:any-link:not(.button):focus-visible,
+main li a:any-link:not(.button):focus-visible {
+  color: var(--background-color);
+  background-size: 100% 100%;
+}
+
+/* buttons: EDS reset, then source CTA look (uppercase blue text link with chevron) */
+main .button-container {
+  display: inline;
+}
+
+main a.button:any-link {
+  background: none;
+  border: none;
+  border-radius: 0;
+  color: var(--link-color);
+  font-size: inherit;
+  font-weight: inherit;
+  padding: 0;
+  margin: 0;
+  text-decoration: underline;
+  white-space: normal;
+}
+
+main p.button-container {
+  display: block;
+  margin: 0;
+}
+
+main a.button:any-link,
+main a.button.primary:any-link,
+main a.button.secondary:any-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--brand-body-bold-font);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  letter-spacing: 0.84px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--link-color);
+  transition: color 0.2s;
+}
+
+main a.button:any-link::after {
+  content: '';
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-top: 2px solid currentcolor;
+  border-right: 2px solid currentcolor;
+  transform: rotate(45deg);
+}
+
+main a.button:any-link:hover,
+main a.button:any-link:focus-visible {
+  color: var(--link-hover-color);
+}
+
 button {
   box-sizing: border-box;
   display: inline-block;
@@ -185,38 +283,23 @@ button {
   border-radius: 2.4em;
   padding: 0.5em 1.2em;
   font-family: var(--body-font-family);
-  font-style: normal;
   font-weight: 500;
   line-height: 1.25;
   text-align: center;
-  text-decoration: none;
   background-color: var(--link-color);
   color: var(--background-color);
   cursor: pointer;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 
-a.button:hover,
-a.button:focus,
 button:hover,
 button:focus {
-  background-color: var(--link-hover-color);
-  cursor: pointer;
+  background-color: var(--brand-blue-dark);
 }
 
 button:disabled,
 button:disabled:hover {
   background-color: var(--light-color);
   cursor: unset;
-}
-
-a.button.secondary,
-button.secondary {
-  background-color: unset;
-  border: 2px solid currentcolor;
-  color: var(--text-color);
 }
 
 main img {
@@ -238,23 +321,34 @@ main img {
 
 /* sections */
 main > .section {
-  margin: 40px 0;
+  margin: 0 0 var(--section-spacing);
 }
 
 main > .section > div {
-  max-width: 1200px;
+  max-width: var(--brand-content-max-width);
   margin: auto;
-  padding: 0 24px;
+  padding: 0 var(--section-gutter);
+  box-sizing: border-box;
 }
 
 main > .section:first-of-type {
   margin-top: 0;
 }
 
+/* default content: centered 8-of-12 column (source container-medium, 880px) */
 @media (width >= 900px) {
-  main > .section > div {
-    padding: 0 32px;
+  main > .section > .default-content-wrapper {
+    max-width: calc(880px + (2 * var(--section-gutter)));
   }
+
+  main > .section > .default-content-wrapper h2 {
+    margin-bottom: 40px;
+  }
+}
+
+/* hero sits flush against the next section (source: no-bottom-margin) */
+main > .section.hero-overlap-card-container {
+  margin-bottom: 0;
 }
 
 /* section metadata */
@@ -263,4 +357,34 @@ main .section.highlight {
   background-color: var(--light-color);
   margin: 0;
   padding: 40px 0;
+}
+
+/* light-blue: inset lavender panel (#f1f3ff) */
+main > .section.light-blue {
+  max-width: calc(var(--brand-content-max-width) - (2 * var(--brand-gutter)));
+  margin: 0 var(--section-gutter) var(--section-spacing);
+  padding: 32px 0;
+  background-color: var(--brand-light-blue);
+  box-sizing: border-box;
+}
+
+main > .section.light-blue > div {
+  padding: 0 35px;
+}
+
+@media (width >= 900px) {
+  main > .section.light-blue {
+    padding: var(--brand-section-spacing) 0;
+  }
+
+  main > .section.light-blue > div {
+    padding: 0 var(--section-gutter);
+  }
+}
+
+@media (width >= 1440px) {
+  main > .section.light-blue {
+    margin-left: auto;
+    margin-right: auto;
+  }
 }

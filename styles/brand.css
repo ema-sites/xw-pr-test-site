@@ -1,0 +1,24 @@
+/* Brand tokens extracted from https://www.abbvie.com/privacy-center.html */
+:root {
+  /* colors */
+  --brand-navy: #071d49;
+  --brand-blue: #0066f5;
+  --brand-blue-dark: #035fe6;
+  --brand-green: #338700;
+  --brand-light-blue: #f1f3ff;
+  --brand-black: #000;
+
+  /* fonts */
+  --brand-heading-font: 'F37 Lineca Medium', f37-lineca-fallback, helvetica, arial, sans-serif;
+  --brand-heading-book-font: 'F37 Lineca Book', f37-lineca-fallback, helvetica, arial, sans-serif;
+  --brand-body-font: 'Roboto Regular', roboto-fallback, helvetica, arial, sans-serif;
+  --brand-body-light-font: 'Roboto Light', roboto-fallback, helvetica, arial, sans-serif;
+  --brand-body-bold-font: 'Roboto Bold', roboto-fallback, helvetica, arial, sans-serif;
+
+  /* layout */
+  --brand-content-max-width: 1440px;
+  --brand-gutter: 55px;
+  --brand-grid-gap: 20px;
+  --brand-section-spacing: 80px;
+  --brand-nav-height: 88px;
+}
