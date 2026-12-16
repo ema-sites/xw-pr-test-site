@@ -1,0 +1,174 @@
+/* Hero Split -- values from source computed styles (wknd-trendsetters.site/faq) */
+
+.hero-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 64px;
+  align-items: start;
+  color: #000;
+  font-family: 'Instrument Sans', var(--body-font-family);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.hero-split.hero-split-has-image {
+  align-items: center;
+}
+
+.hero-split .hero-split-content,
+.hero-split .hero-split-media {
+  min-width: 0;
+}
+
+/* headings */
+.hero-split h1,
+.hero-split h2,
+.hero-split h3 {
+  margin: 0;
+  font-family: syncopate, var(--heading-font-family);
+  font-weight: 700;
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: #000;
+}
+
+.hero-split h1 {
+  font-size: 28px;
+  letter-spacing: -0.02em;
+}
+
+.hero-split h2 {
+  font-size: 24px;
+}
+
+/* intro text */
+.hero-split .hero-split-content p {
+  margin: 16px 0 0;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #404040;
+}
+
+/* media column */
+.hero-split .hero-split-media {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.hero-split .hero-split-media picture {
+  display: block;
+}
+
+.hero-split .hero-split-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* secondary text column (contact list) */
+.hero-split .hero-split-aside h3 {
+  margin-top: 32px;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  color: #666;
+}
+
+.hero-split .hero-split-aside > h3:first-child,
+.hero-split .hero-split-aside > .prosemirror-editor:first-child h3 {
+  margin-top: 0;
+}
+
+.hero-split .hero-split-aside p {
+  margin: 8px 0 0;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #000;
+}
+
+.hero-split .hero-split-media p:has(picture) {
+  margin: 0;
+}
+
+/* image look: smaller intro text, subheading after the heading */
+.hero-split.hero-split-has-image .hero-split-content p {
+  font-size: 16px;
+}
+
+.hero-split.hero-split-has-image .hero-split-content > p:nth-child(2),
+.hero-split.hero-split-has-image .hero-split-content > .prosemirror-editor:nth-child(2) p {
+  margin-top: 24px;
+  font-size: 18px;
+  color: #000;
+}
+
+/* contact links: EDS auto-decorates them as buttons; render as plain text links */
+main .hero-split a:any-link,
+main .hero-split a.button:any-link {
+  display: block;
+  max-width: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background-color: transparent;
+  color: #000;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: start;
+  text-decoration: none;
+  white-space: normal;
+  overflow: visible;
+}
+
+main .hero-split a:hover,
+main .hero-split a.button:hover,
+main .hero-split a.button:focus {
+  background-color: transparent;
+  color: #000;
+  text-decoration: none;
+}
+
+main .hero-split a:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+
+@media (width >= 480px) {
+  .hero-split h1 {
+    font-size: 32px;
+  }
+
+  .hero-split h2 {
+    font-size: 28px;
+  }
+}
+
+@media (width >= 768px) {
+  .hero-split h1 {
+    font-size: 40px;
+  }
+
+  .hero-split h2 {
+    font-size: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .hero-split {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-split h1 {
+    font-size: 56px;
+  }
+
+  .hero-split h2 {
+    font-size: 40px;
+  }
+}

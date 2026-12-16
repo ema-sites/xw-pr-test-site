@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "projectType": "xwalk"
+  },
+  "templates": [
+    {
+      "name": "faq",
+      "urls": [
+        "https://www.wknd-trendsetters.site/faq"
+      ],
+      "representativeUrl": "https://www.wknd-trendsetters.site/faq",
+      "description": "FAQ page: split intro hero with photo, expandable question list, split contact section and a centered call-to-action band",
+      "urlPattern": "/*",
+      "blocks": [
+        {
+          "name": "hero-split",
+          "instances": [
+            "header.section.secondary-section .grid-layout",
+            "section.section.secondary-section .grid-layout"
+          ]
+        },
+        {
+          "name": "accordion-faq",
+          "instances": [
+            ".faq-list"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "faq-hero",
+          "name": "FAQ hero",
+          "selector": [
+            "#main-content > header.section.secondary-section",
+            "header.section.secondary-section"
+          ],
+          "style": "light-grey",
+          "blocks": [
+            "hero-split"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "faq-list",
+          "name": "FAQ list",
+          "selector": [
+            "#main-content > section.section:not(.secondary-section):not(.accent-section)",
+            "section.section:not(.secondary-section):not(.accent-section)"
+          ],
+          "style": null,
+          "blocks": [
+            "accordion-faq"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "contact",
+          "name": "Let's connect",
+          "selector": [
+            "#main-content > section.section.secondary-section",
+            "section.section.secondary-section"
+          ],
+          "style": "light-grey",
+          "blocks": [
+            "hero-split"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "join-cta",
+          "name": "Join CTA",
+          "selector": [
+            "#main-content > section.section.accent-section",
+            "section.section.accent-section"
+          ],
+          "style": "lime, centered",
+          "blocks": [],
+          "defaultContent": [
+            ".accent-section .utility-text-align-center"
+          ]
+        }
+      ]
+    }
+  ]
+}

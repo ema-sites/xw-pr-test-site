@@ -1,0 +1,26 @@
+{
+  "variantName": "hero-split",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + text + image"
+  },
+  "contentPattern": "Two-column split layout (stacks on mobile). Content column: large heading (h1 or h2), optional subheading and paragraph. Second column: either a single image (rounded, 4:3) or secondary rich text such as a list of labelled contact items (small heading + link/paragraph). Rows: image (optional), text, secondary text (optional).",
+  "options": [],
+  "memberVariantIds": [
+    "v_f535cb98525b"
+  ],
+  "usage": {
+    "description": "Use for page-opening heroes with heading and intro text beside a photo (FAQ hero), and for split 'Let's connect' sections with intro text beside contact details on https://www.wknd-trendsetters.site/faq.",
+    "pagesUsing": [
+      "/faq"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2026-12-16T17:45:00Z"
+  },
+  "reuseGuidance": "Reuse wherever a heading/text column sits beside an image or a secondary text column. Use the base hero block for full-bleed background-image heroes, and columns for more than two columns."
+}
