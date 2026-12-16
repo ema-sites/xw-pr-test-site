@@ -1,0 +1,96 @@
+/* Accordion FAQ: stacked rounded cards with a plus icon (rotates 45deg when open). */
+.accordion-faq {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.accordion-faq details {
+  border: 1px solid #e8e8e8;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.accordion-faq details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 32px;
+  color: #000;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.6;
+  cursor: pointer;
+  list-style: none;
+  transition: background-color 0.15s;
+}
+
+.accordion-faq details summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-faq details summary:hover {
+  background-color: #f5f5f5;
+}
+
+.accordion-faq details summary:focus-visible {
+  outline: 2px solid #000;
+
+  /* inset so the ring is not clipped by the card's overflow: hidden (source ring is clipped) */
+  outline-offset: -2px;
+}
+
+.accordion-faq .accordion-faq-item-question p {
+  margin: 0;
+}
+
+/* plus icon: source SVG is 20px, viewBox 24, lines 5-19 with stroke-width 2 and round caps */
+.accordion-faq .accordion-faq-item-icon {
+  position: relative;
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+}
+
+.accordion-faq .accordion-faq-item-icon::before,
+.accordion-faq .accordion-faq-item-icon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(20px * 16 / 24);
+  height: calc(20px * 2 / 24);
+  border-radius: 1px;
+  background-color: currentcolor;
+  transform: translate(-50%, -50%);
+}
+
+.accordion-faq .accordion-faq-item-icon::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.accordion-faq details[open] .accordion-faq-item-icon {
+  transform: rotate(45deg);
+}
+
+.accordion-faq details .accordion-faq-item-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  padding: 0 32px 32px;
+  color: #404040;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.accordion-faq details .accordion-faq-item-body p {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .accordion-faq .accordion-faq-item-icon {
+    transition: transform 0.3s;
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "variantName": "accordion-faq",
+  "baseBlock": "accordion",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "text"
+  },
+  "contentPattern": "One row per FAQ item: first cell holds the question (summary), second cell holds the rich-text answer. Items render as stacked, rounded, bordered disclosure cards with a plus/minus toggle icon on the right.",
+  "options": [],
+  "memberVariantIds": [
+    "v_f431ca6c0b25"
+  ],
+  "usage": {
+    "description": "Use for FAQ lists of expandable question/answer pairs in a narrow centered column (e.g. https://www.wknd-trendsetters.site/faq).",
+    "pagesUsing": [
+      "/faq"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2026-12-16T17:45:00Z"
+  },
+  "reuseGuidance": "Reuse for any stacked question/answer disclosure list. Use the base accordion block when square, chevron-style panels are wanted instead of rounded FAQ cards."
+}
