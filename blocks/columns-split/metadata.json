@@ -1,0 +1,19 @@
+{
+  "variantName": "columns-split",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Equal 50/50 two-column split inside a light-grey band; text column first, paired with a rounded photo (vertically centred) or a stack of contact details (top-aligned). Stacks in authored order on mobile.",
+  "contentPattern": "Fixed two-part side-by-side layout: column 1 holds text (heading, paragraphs, links); column 2 holds an image or more text (e.g. contact labels and links). Text stays first when stacked on mobile.",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://www.wknd-trendsetters.site/faq",
+  "blockStructure": [
+    [
+      "Column 1: text (heading, paragraphs, links)",
+      "Column 2: image or text"
+    ],
+    "additional rows with same cell count"
+  ],
+  "usage": "Intro or contact sections that pair a heading and copy with a photo or a list of contact details, side by side on desktop and text-first when stacked.",
+  "reuseGuidance": "Use for two equal cells where the authored order must be preserved on mobile. Use columns-media for alternating image/text rows and columns-sidebar or columns-teaser for unequal text splits."
+}

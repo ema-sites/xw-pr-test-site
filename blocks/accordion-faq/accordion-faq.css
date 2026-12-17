@@ -1,0 +1,79 @@
+/* accordion-faq: narrow centred list of separate rounded question cards */
+.accordion-faq {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 720px;
+  margin-inline: auto;
+  color: rgb(0 0 0);
+}
+
+.accordion-faq .accordion-faq-item {
+  border: 1px solid #e8e8e8;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* question row */
+.accordion-faq .accordion-faq-item-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 32px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.6;
+  list-style: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.accordion-faq .accordion-faq-item-label::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-faq .accordion-faq-item-label:hover {
+  background-color: #f5f5f5;
+}
+
+/* source focus ring is 2px solid black; inset so the card's overflow does not clip it */
+.accordion-faq .accordion-faq-item-label:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: -4px;
+}
+
+.accordion-faq .accordion-faq-item-label p {
+  margin: 0;
+}
+
+/* plus icon (20px, 2px round stroke), rotates to a cross when open */
+.accordion-faq .accordion-faq-item-label::after {
+  content: '';
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  background-color: currentcolor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Cline x1='12' y1='5' x2='12' y2='19'/%3E%3Cline x1='5' y1='12' x2='19' y2='12'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.accordion-faq .accordion-faq-item[open] .accordion-faq-item-label::after {
+  transform: rotate(45deg);
+}
+
+/* answer */
+.accordion-faq .accordion-faq-item-body {
+  padding: 0 32px 32px;
+  color: #404040;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.accordion-faq .accordion-faq-item-body p {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .accordion-faq .accordion-faq-item-label::after {
+    transition: transform 0.3s ease;
+  }
+}

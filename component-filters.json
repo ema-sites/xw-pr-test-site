@@ -29,7 +29,15 @@
       "columns-sidebar",
       "columns-teaser",
       "cards-image-link",
-      "columns-media"
+      "columns-media",
+      "columns-split",
+      "accordion-faq"
+    ]
+  },
+  {
+    "id": "accordion-faq",
+    "components": [
+      "accordion-faq-item"
     ]
   },
   {
@@ -64,6 +72,12 @@
   },
   {
     "id": "columns-sidebar",
+    "components": [
+      "column"
+    ]
+  },
+  {
+    "id": "columns-split",
     "components": [
       "column"
     ]

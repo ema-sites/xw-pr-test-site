@@ -1,0 +1,154 @@
+/* columns-split: two equal cells (text + photo, or text + contact details).
+   Source: .grid-layout.tablet-1-column.grid-gap-xxl — one column below 992px. */
+.columns-split {
+  max-width: 1152px;
+  margin: 0 auto;
+  color: #000;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.columns-split > div {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 64px;
+}
+
+.columns-split > div + div {
+  margin-top: 64px;
+}
+
+.columns-split > div > div {
+  min-width: 0;
+}
+
+/* headings */
+.columns-split h1,
+.columns-split h2,
+.columns-split h3 {
+  margin: 0;
+  color: #000;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: normal;
+  text-transform: uppercase;
+}
+
+.columns-split h1 {
+  margin-bottom: 24px;
+  font-size: 28px;
+  letter-spacing: -0.02em;
+}
+
+.columns-split h2 {
+  font-size: 24px;
+}
+
+/* body copy: margins collapse with the heading's bottom margin (24px after h1, 16px after h2) */
+.columns-split p {
+  margin: 16px 0 0;
+  color: #404040;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* contact details: small grey label, 8px to its value, 32px between items */
+.columns-split .columns-split-col h3 {
+  margin-top: 32px;
+  color: #666;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+}
+
+.columns-split .columns-split-col > h3:first-child,
+.columns-split .columns-split-col > .prosemirror-editor:first-child h3 {
+  margin-top: 0;
+}
+
+.columns-split .columns-split-col:has(h3) p {
+  margin-top: 8px;
+  color: #000;
+}
+
+/* intro body copy is the smaller paragraph; the subheading after the h1 stays 18px black */
+.columns-split .columns-split-col:has(h1) p {
+  font-size: 16px;
+}
+
+.columns-split .columns-split-col p.columns-split-subheading,
+.columns-split .columns-split-col .prosemirror-editor:has(.columns-split-subheading) p {
+  color: #000;
+  font-size: 18px;
+}
+
+/* contact links: plain text in the source (no button or underline treatment) */
+main .columns-split .columns-split-col p a:any-link {
+  display: block;
+  padding: 0;
+  margin: 0;
+  background: none;
+  color: #000;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 400;
+  line-height: inherit;
+  letter-spacing: normal;
+  text-decoration: none;
+  text-transform: none;
+}
+
+main .columns-split .columns-split-col p a:any-link::after {
+  content: none;
+}
+
+/* photo */
+.columns-split .columns-split-img-col picture {
+  display: block;
+}
+
+.columns-split img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+@media (width >= 480px) {
+  .columns-split h1 {
+    font-size: 32px;
+  }
+
+  .columns-split h2 {
+    font-size: 28px;
+  }
+}
+
+@media (width >= 768px) {
+  .columns-split h1 {
+    font-size: 40px;
+  }
+
+  .columns-split h2 {
+    font-size: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  .columns-split > div {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .columns-split > div.columns-split-row-media {
+    align-items: center;
+  }
+
+  .columns-split h1 {
+    font-size: 56px;
+  }
+
+  .columns-split h2 {
+    font-size: 40px;
+  }
+}

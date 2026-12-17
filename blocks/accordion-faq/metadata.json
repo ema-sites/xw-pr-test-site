@@ -1,0 +1,19 @@
+{
+  "variantName": "accordion-faq",
+  "baseBlock": "accordion",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Narrow centred (~720px) list of separate rounded, bordered question cards with a plus/minus toggle and a small gap between items; native details/summary expand and collapse.",
+  "contentPattern": "Interactive expand/collapse Q&A list: one row per item, cell 1 the question, cell 2 the answer paragraph(s).",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://www.wknd-trendsetters.site/faq",
+  "blockStructure": [
+    [
+      "Question",
+      "Answer (rich text)"
+    ],
+    "one row per FAQ item"
+  ],
+  "usage": "FAQ lists where each question opens to reveal its answer, shown as separate cards in a narrow centred column.",
+  "reuseGuidance": "Use for FAQ-style question/answer lists. Use the base accordion for full-width joined panels with a chevron indicator."
+}

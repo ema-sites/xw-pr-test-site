@@ -115,6 +115,79 @@
           ]
         }
       ]
+    },
+    {
+      "name": "faq",
+      "urls": [
+        "https://www.wknd-trendsetters.site/faq"
+      ],
+      "representativeUrl": "https://www.wknd-trendsetters.site/faq",
+      "description": "WKND Trendsetters FAQ page: intro split, FAQ accordion, contact split, CTA band",
+      "blocks": [
+        {
+          "name": "columns-split",
+          "instances": [
+            ".secondary-section .grid-layout"
+          ]
+        },
+        {
+          "name": "accordion-faq",
+          "instances": [
+            ".faq-list"
+          ]
+        }
+      ],
+      "urlPattern": "/faq",
+      "sections": [
+        {
+          "id": "intro",
+          "name": "Intro",
+          "selector": [
+            "header.section.secondary-section"
+          ],
+          "style": "light-grey",
+          "blocks": [
+            "columns-split"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "faq-list",
+          "name": "FAQ list",
+          "selector": [
+            "section.section:has(.faq-list)"
+          ],
+          "style": null,
+          "blocks": [
+            "accordion-faq"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "connect",
+          "name": "Let's connect",
+          "selector": [
+            "section.section.secondary-section"
+          ],
+          "style": "light-grey",
+          "blocks": [
+            "columns-split"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "join-cta",
+          "name": "Join CTA",
+          "selector": [
+            "section.section.accent-section"
+          ],
+          "style": "yellow, centered",
+          "blocks": [],
+          "defaultContent": [
+            ".accent-section .utility-text-align-center"
+          ]
+        }
+      ]
     }
   ],
   "metadata": {
