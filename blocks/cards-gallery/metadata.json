@@ -1,0 +1,20 @@
+{
+  "variantName": "cards-gallery",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": {
+    "variantDescriptor": "Image-only gallery: 3-up grid followed by full-width wide image",
+    "stylingNotes": "Dark (#0f1a14) band; H2 left with \"Field Notes\" text link right; 3-up image grid then one full-width wide image.",
+    "background": "#0f1a14",
+    "purpose": "Image gallery in a 3-up grid; a single leftover image spans the full width"
+  },
+  "contentPattern": {
+    "description": "Look-alike image items flowing in a grid (gallery).",
+    "structure": "one row per image: image | caption (optional)"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Photo galleries such as \"In the Field\".",
+  "reuseGuidance": "Author 3, 6, ... images for a full grid, or 4, 7, ... to finish with one wide image.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

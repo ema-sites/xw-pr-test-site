@@ -1,0 +1,27 @@
+{
+  "variantName": "columns-featured",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "variantDescriptor": "Two columns: large rounded image left, editorial text with eyebrow tag and CTA right",
+    "stylingNotes": "Beige (#f0ece4) band; image left, text right (tag, H2, paragraph, dark pill button).",
+    "background": "#f0ece4",
+    "purpose": "Featured story with a large image beside editorial text and a CTA"
+  },
+  "contentPattern": {
+    "description": "Fixed two-part side-by-side layout (image | text) that never wraps into a grid.",
+    "structure": "one row with two cells: image | text (eyebrow paragraph, H2, paragraph, CTA link)"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": {
+    "description": "Spotlight a single article or story in a two-part image | text layout.",
+    "pagesUsing": [
+      "/faq"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2026-12-17"
+  },
+  "reuseGuidance": "Use for a fixed image-beside-text feature. Put the image in either cell; on mobile the image stacks first.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

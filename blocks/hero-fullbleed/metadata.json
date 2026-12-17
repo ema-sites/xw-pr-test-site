@@ -1,0 +1,20 @@
+{
+  "variantName": "hero-fullbleed",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "variantDescriptor": "Full-bleed photo background with overlay, left-aligned eyebrow, H1, lead and two buttons",
+    "stylingNotes": "Full-bleed mountain photo with dark overlay; eyebrow tag, H1, lead paragraph, accent + ghost buttons. Photo background belongs to the hero block, section not colored.",
+    "background": "#ffffff",
+    "purpose": "Page-opening hero with a full-bleed background photo, dark overlay and overlaid headline and CTAs"
+  },
+  "contentPattern": {
+    "description": "Prominent full-bleed background photo with overlaid headline and CTAs.",
+    "structure": "row 1: background image (optional); row 2: text with optional eyebrow paragraph, H1, lead paragraph and CTA links"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Top of landing/home pages where a large photo carries the headline and primary CTAs.",
+  "reuseGuidance": "Use for full-bleed photo heroes with overlaid text. For a text-only CTA banner use hero-cta.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

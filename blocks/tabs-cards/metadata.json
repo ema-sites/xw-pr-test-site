@@ -1,0 +1,20 @@
+{
+  "variantName": "tabs-cards",
+  "baseBlock": "tabs",
+  "canonicalModel": "collection",
+  "visualCharacteristics": {
+    "variantDescriptor": "Underlined tab menu; each panel is a 3-up grid of article cards (image, tag, title, description)",
+    "stylingNotes": "White section; H2 with rule beneath, tab menu (Climbing, Water, Cycling, Hiking), each panel a 3-up grid of article cards.",
+    "background": "#ffffff",
+    "purpose": "Tabbed browser where each panel shows a grid of article cards"
+  },
+  "contentPattern": {
+    "description": "Interactive tabbed component; article cards stay inside each tab panel (blocks cannot nest).",
+    "structure": "one row per article card: tab label | card content (image, tag paragraph, H3 linked to the detail page, description paragraph). Consecutive rows with the same tab label form one tab panel."
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Browse content by category; each tab holds a 3-up grid of article cards.",
+  "reuseGuidance": "Add one row per card and repeat the tab name in the first cell; rows sharing a tab name are grouped into that tab in order. Link the card heading to make the whole card clickable.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

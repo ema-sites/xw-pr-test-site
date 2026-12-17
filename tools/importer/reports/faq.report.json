@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.wknd-trendsetters.site/faq",
+  "path": "faq",
+  "timestamp": "2026-12-17T20:54:09.489Z",
+  "title": "FAQ - The Fashion Blog",
+  "template": "faq",
+  "blocks": [
+    "columns-featured",
+    "columns-featured",
+    "accordion-faq"
+  ],
+  "importScript": "e57369ebb97d"
+}

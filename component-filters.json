@@ -28,9 +28,33 @@
     ]
   },
   {
+    "id": "accordion-faq",
+    "components": [
+      "accordion-faq-item"
+    ]
+  },
+  {
     "id": "accordion",
     "components": [
       "accordion-item"
+    ]
+  },
+  {
+    "id": "cards-gallery",
+    "components": [
+      "cards-gallery-card"
+    ]
+  },
+  {
+    "id": "cards-numbered",
+    "components": [
+      "cards-numbered-card"
+    ]
+  },
+  {
+    "id": "cards-ticker",
+    "components": [
+      "cards-ticker-card"
     ]
   },
   {
@@ -43,6 +67,12 @@
     "id": "carousel",
     "components": [
       "carousel-item"
+    ]
+  },
+  {
+    "id": "columns-featured",
+    "components": [
+      "column"
     ]
   },
   {
@@ -82,6 +112,12 @@
     "id": "table-4-columns",
     "components": [
       "table-col-4"
+    ]
+  },
+  {
+    "id": "tabs-cards",
+    "components": [
+      "tabs-cards-item"
     ]
   },
   {
