@@ -1,0 +1,39 @@
+.columns-featured > .columns-featured-row {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.columns-featured .columns-featured-img-col {
+  order: 0;
+  line-height: 0;
+}
+
+.columns-featured .columns-featured-text-col {
+  order: 1;
+}
+
+.columns-featured .columns-featured-img-col picture,
+.columns-featured .columns-featured-img-col img {
+  display: block;
+  width: 100%;
+}
+
+.columns-featured .columns-featured-img-col img {
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+@media (width >= 900px) {
+  .columns-featured > .columns-featured-row {
+    flex-direction: row;
+    align-items: center;
+    gap: 48px;
+  }
+
+  .columns-featured > .columns-featured-row > div {
+    flex: 1;
+    order: unset;
+  }
+}

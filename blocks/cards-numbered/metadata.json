@@ -1,0 +1,20 @@
+{
+  "variantName": "cards-numbered",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": {
+    "variantDescriptor": "Stacked list rows: large accent number beside H3 + paragraph, divided by rules",
+    "stylingNotes": "Beige (#f0ece4) band, narrow container; H2 then 3 editorial items: large orange number left, H3 + paragraph right, separated by orange rules.",
+    "background": "#f0ece4",
+    "purpose": "Stacked numbered editorial list with a large number beside each heading and paragraph"
+  },
+  "contentPattern": {
+    "description": "Repeating structure with number placed beside text, which default content cannot lay out; number kept as text, not heading.",
+    "structure": "one row per item: image (optional) | text with optional number paragraph (\"01\"), H3 and paragraph"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Principles, steps or \"how we work\" lists.",
+  "reuseGuidance": "Type the number as the first paragraph or leave it out to auto-number 01, 02, 03. Keep the number as text, not a heading.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

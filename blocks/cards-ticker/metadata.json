@@ -1,0 +1,20 @@
+{
+  "variantName": "cards-ticker",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": {
+    "variantDescriptor": "Text-only items in a single auto-scrolling marquee line with dot separators",
+    "stylingNotes": "Full-width horizontal marquee strip of activity names separated by dots, auto-scrolling, large display type.",
+    "background": "#ffffff",
+    "purpose": "Auto-scrolling marquee strip of short labels separated by dots"
+  },
+  "contentPattern": {
+    "description": "Repeating look-alike items rendered as an animated marquee; needs block behavior. Duplicated second run is presentation only, author once.",
+    "structure": "one row per item: image (optional, hidden) | text label"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Decorative strip of activity/category names between sections.",
+  "reuseGuidance": "Author each item once; the block duplicates the run for the loop. Motion stops under prefers-reduced-motion.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

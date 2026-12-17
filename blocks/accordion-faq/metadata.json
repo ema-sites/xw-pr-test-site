@@ -1,0 +1,27 @@
+{
+  "variantName": "accordion-faq",
+  "baseBlock": "accordion",
+  "canonicalModel": "collection",
+  "visualCharacteristics": {
+    "variantDescriptor": "Bordered rounded rows with question and plus icon, narrow column",
+    "stylingNotes": "White section, narrow container; H2 then 3 collapsible FAQ rows with plus icons.",
+    "background": "#ffffff",
+    "purpose": "Expandable FAQ list with bordered rows and plus/minus icons"
+  },
+  "contentPattern": {
+    "description": "Interactive expand/collapse Q&A.",
+    "structure": "one row per item: question | answer"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": {
+    "description": "Short FAQ lists on landing pages.",
+    "pagesUsing": [
+      "/faq"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2026-12-17"
+  },
+  "reuseGuidance": "Use for question/answer pairs; the answer cell accepts rich text.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

@@ -1,0 +1,20 @@
+{
+  "variantName": "hero-cta",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "variantDescriptor": "Text-only centered CTA banner: H2, paragraph, two buttons, no image",
+    "stylingNotes": "Orange accent (#e8651a) band, centered text: H2, paragraph, dark + ghost buttons.",
+    "background": "#e8651a",
+    "purpose": "Centered text-only call-to-action banner"
+  },
+  "contentPattern": {
+    "description": "Section is hinted as a block: a text-only call-to-action banner (hero without image). Section keeps its orange style.",
+    "structure": "row 1: background image (optional, usually empty); row 2: text with H2, paragraph and CTA links"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Closing CTA band near the bottom of a page; the band color comes from the section style.",
+  "reuseGuidance": "Leave the image empty for a text-only banner; add one to place it behind the text.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

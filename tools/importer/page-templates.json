@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "projectType": "xwalk"
+  },
+  "templates": [
+    {
+      "name": "faq",
+      "urls": [
+        "https://www.wknd-trendsetters.site/faq"
+      ],
+      "representativeUrl": "https://www.wknd-trendsetters.site/faq",
+      "description": "WKND Trendsetters FAQ page: intro text beside photo, FAQ accordion, contact details and closing join CTA",
+      "urlPattern": "/faq",
+      "blocks": [
+        {
+          "name": "columns-featured",
+          "instances": [
+            "header.section.secondary-section .grid-layout",
+            "section.section.secondary-section .grid-layout"
+          ]
+        },
+        {
+          "name": "accordion-faq",
+          "instances": [
+            ".faq-list"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "rc1",
+          "name": "Page Intro",
+          "selector": [
+            "#main-content > header.section.secondary-section",
+            "header.section.secondary-section"
+          ],
+          "style": "light-grey",
+          "blocks": [
+            "columns-featured"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc2",
+          "name": "FAQ List",
+          "selector": [
+            "section.section:has(.faq-list)",
+            "#main-content > section.section:nth-of-type(1)"
+          ],
+          "style": null,
+          "blocks": [
+            "accordion-faq"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc3",
+          "name": "Let's Connect",
+          "selector": [
+            "section.section.secondary-section",
+            "#main-content > section.section.secondary-section"
+          ],
+          "style": "light-grey",
+          "blocks": [
+            "columns-featured"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc4",
+          "name": "Join CTA",
+          "selector": [
+            "section.section.accent-section",
+            "#main-content > section.section.accent-section"
+          ],
+          "style": "lime, centered",
+          "blocks": [],
+          "defaultContent": [
+            "section.accent-section h2",
+            "section.accent-section p",
+            "section.accent-section .button-group"
+          ]
+        }
+      ]
+    }
+  ]
+}

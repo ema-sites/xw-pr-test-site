@@ -1,0 +1,64 @@
+.cards-ticker-container .cards-ticker-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.cards-ticker {
+  overflow: hidden;
+  padding: 16px 0;
+}
+
+.cards-ticker .cards-ticker-track {
+  display: flex;
+  width: max-content;
+  animation: cards-ticker-scroll 40s linear infinite;
+}
+
+.cards-ticker:hover .cards-ticker-track {
+  animation-play-state: paused;
+}
+
+.cards-ticker .cards-ticker-list {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards-ticker .cards-ticker-item {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+/* dot separator after every item, including the last, so the loop joins evenly */
+.cards-ticker .cards-ticker-item::after {
+  content: '\00B7';
+  padding: 0 0.75em;
+}
+
+.cards-ticker .cards-ticker-item-body > * {
+  margin: 0;
+}
+
+.cards-ticker .cards-ticker-item-image {
+  display: none;
+}
+
+@keyframes cards-ticker-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cards-ticker .cards-ticker-track {
+    animation: none;
+  }
+}
