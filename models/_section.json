@@ -59,7 +59,10 @@
         "table",
         "text",
         "title",
-        "video"
+        "video",
+        "cards-article",
+        "columns-featured-article",
+        "hero-split"
       ]
     }
   ]

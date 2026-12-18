@@ -1,0 +1,37 @@
+{
+  "variantName": "hero-split",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "photo-side",
+    "structure": "heading + text + link + image",
+    "purpose": "Page-opening hero with a large title, intro text and call-to-action buttons beside a photo (image next to the text, not behind it)"
+  },
+  "contentPattern": {
+    "rows": "two rows",
+    "cells": [
+      {
+        "name": "image",
+        "content": "hero photo (shown to the right of the text)"
+      },
+      {
+        "name": "text",
+        "content": "h1 heading, intro paragraph, one or more CTA links"
+      }
+    ],
+    "structure": "row 1 hero image, row 2 h1 heading, intro paragraph and CTA links (image renders beside the text)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_f535cb98525b"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.wknd-trendsetters.site/blog"
+    ]
+  },
+  "reuseGuidance": "Use at the top of landing/listing pages where the image sits beside the headline. For a full-bleed background image use the standard hero block."
+}

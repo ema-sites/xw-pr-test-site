@@ -1,0 +1,103 @@
+{
+  "metadata": {
+    "projectType": "xwalk"
+  },
+  "templates": [
+    {
+      "name": "blog-listing",
+      "urls": [
+        "https://www.wknd-trendsetters.site/blog"
+      ],
+      "description": "Listing page with split hero, a featured-article image-and-text spotlight, a grid of article cards, and a closing call-to-action band",
+      "blocks": [
+        {
+          "name": "hero-split",
+          "instances": [
+            "main > header.section.secondary-section"
+          ],
+          "pageInstances": {
+            "https://www.wknd-trendsetters.site/blog": [
+              "#main-content > header"
+            ]
+          }
+        },
+        {
+          "name": "columns-featured-article",
+          "instances": [
+            "main > section.section:not(.secondary-section):not(.accent-section)"
+          ],
+          "pageInstances": {
+            "https://www.wknd-trendsetters.site/blog": [
+              "#main-content > section:nth-child(2)"
+            ]
+          }
+        },
+        {
+          "name": "cards-article",
+          "instances": [
+            "main > section.section.secondary-section > .container > .grid-layout.desktop-4-column"
+          ],
+          "pageInstances": {
+            "https://www.wknd-trendsetters.site/blog": [
+              "#articles > div > div.grid-layout.desktop-4-column.tablet-2-column-1.mobile-portrait-1-column.grid-gap-md"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "hero",
+          "name": "hero",
+          "selector": [
+            "main > header.section.secondary-section"
+          ],
+          "style": "light",
+          "blocks": [
+            "hero-split"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "featured-article",
+          "name": "featured-article",
+          "selector": [
+            "main > section.section:not(.secondary-section):not(.accent-section)"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-featured-article"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "latest-articles",
+          "name": "latest-articles",
+          "selector": [
+            "main > section.section.secondary-section"
+          ],
+          "style": "light",
+          "blocks": [
+            "cards-article"
+          ],
+          "defaultContent": [
+            "main > section.section.secondary-section > .container > .utility-text-align-center"
+          ]
+        },
+        {
+          "id": "subscribe-cta",
+          "name": "subscribe-cta",
+          "selector": [
+            "main > section.section.accent-section"
+          ],
+          "style": "accent",
+          "blocks": [],
+          "defaultContent": [
+            "main > section.section.accent-section h2",
+            "main > section.section.accent-section p",
+            "main > section.section.accent-section .button-group"
+          ]
+        }
+      ]
+    }
+  ]
+}

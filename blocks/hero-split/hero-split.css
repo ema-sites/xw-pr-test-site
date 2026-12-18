@@ -1,0 +1,116 @@
+/* hero-split: values from source computed styles (wknd-trendsetters /blog header).
+ * Section background/padding come from the section style (light), not from this block. */
+.hero-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 64px;
+  align-items: center;
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 64px 0;
+  color: #000;
+  font-family: "Instrument Sans", var(--body-font-family);
+}
+
+.hero-split .hero-split-content h1 {
+  margin: 0;
+  font-family: Syncopate, var(--heading-font-family);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 30.8px;
+  letter-spacing: -0.56px;
+  text-transform: uppercase;
+  color: #000;
+}
+
+.hero-split .hero-split-content p {
+  margin: 24px 0 0;
+  font-size: 18px;
+  line-height: 28.8px;
+  color: #000;
+}
+
+.hero-split .hero-split-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.hero-split .hero-split-actions p {
+  margin: 0;
+}
+
+main .hero-split a.button:any-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+  padding: 12px 24px;
+  border: 2px solid #000;
+  border-radius: 9999px;
+  box-shadow: 4px 4px 0 0 #000;
+  background-color: #000;
+  color: #fff;
+  font-family: "Instrument Sans", var(--body-font-family);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22.4px;
+  text-align: center;
+  text-decoration: none;
+}
+
+main .hero-split a.button.secondary:any-link {
+  background-color: #fff;
+  color: #000;
+}
+
+.hero-split .hero-split-media {
+  line-height: 0;
+}
+
+.hero-split .hero-split-media p {
+  margin: 0;
+}
+
+.hero-split .hero-split-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+@media (width >= 900px) {
+  .hero-split {
+    /* source columns measured 576px / 512px in a 1152px container */
+    grid-template-columns: minmax(0, 9fr) minmax(0, 8fr);
+    padding: 128px 0;
+  }
+
+  .hero-split.hero-split-no-media {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-split .hero-split-content h1 {
+    font-size: 56px;
+    line-height: 61.6px;
+    letter-spacing: -1.12px;
+  }
+
+  .hero-split .hero-split-actions {
+    flex-flow: row wrap;
+  }
+
+  main .hero-split a.button:any-link {
+    width: auto;
+    text-align: start;
+  }
+
+  /* source image fills one cell of a two-column inner grid with an 8px gap */
+  .hero-split .hero-split-media img {
+    width: calc((100% - 8px) / 2);
+  }
+}

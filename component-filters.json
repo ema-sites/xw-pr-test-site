@@ -24,13 +24,22 @@
       "table",
       "text",
       "title",
-      "video"
+      "video",
+      "cards-article",
+      "columns-featured-article",
+      "hero-split"
     ]
   },
   {
     "id": "accordion",
     "components": [
       "accordion-item"
+    ]
+  },
+  {
+    "id": "cards-article",
+    "components": [
+      "cards-article-card"
     ]
   },
   {
@@ -43,6 +52,12 @@
     "id": "carousel",
     "components": [
       "carousel-item"
+    ]
+  },
+  {
+    "id": "columns-featured-article",
+    "components": [
+      "column"
     ]
   },
   {
