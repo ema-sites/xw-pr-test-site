@@ -1,0 +1,37 @@
+{
+  "variantName": "cards-article",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "photo-top",
+    "structure": "link + image + heading",
+    "purpose": "Grid of blog article cards: photo, category tag, publish date and title, each card linking to its article"
+  },
+  "contentPattern": {
+    "rows": "one row per card",
+    "cells": [
+      {
+        "name": "image",
+        "content": "article photo"
+      },
+      {
+        "name": "text",
+        "content": "category tag paragraph, date paragraph, heading linking to the article"
+      }
+    ],
+    "structure": "one row per card; cell 1 article image, cell 2 tag, date and linked heading"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_acc22e86e3ce"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.wknd-trendsetters.site/blog"
+    ]
+  },
+  "reuseGuidance": "Use for listings of article/blog post teasers where every card links to a detail page. Put the tag and date as the first two paragraphs of the text cell, followed by the linked heading."
+}

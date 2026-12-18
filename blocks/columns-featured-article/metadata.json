@@ -1,0 +1,37 @@
+{
+  "variantName": "columns-featured-article",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "photo-side",
+    "structure": "image + heading + text + link",
+    "purpose": "Two-column spotlight for one featured article: photo on one side, tag, date, title, summary and a call-to-action button on the other"
+  },
+  "contentPattern": {
+    "rows": "one row, two columns",
+    "cells": [
+      {
+        "name": "column 1",
+        "content": "article photo"
+      },
+      {
+        "name": "column 2",
+        "content": "tag paragraph, date paragraph, heading, summary paragraph, CTA link"
+      }
+    ],
+    "structure": "one row, two columns; column 1 article image, column 2 tag, date, heading, summary and CTA link"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_f431ca6c0b25"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.wknd-trendsetters.site/blog"
+    ]
+  },
+  "reuseGuidance": "Use to spotlight a single featured article or story beside its image. For several teasers use cards-article instead."
+}
